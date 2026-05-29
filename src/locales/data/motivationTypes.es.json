@@ -1,0 +1,263 @@
+{
+  "autonomy": {
+    "name": "Autonomía",
+    "description": "Necesidad de independencia y libertad de elección",
+    "detailedDescription": "Las personas con alta necesidad de autonomía valoran la libertad de elección e independencia en la toma de decisiones. Prefieren trabajar sin microgestión y quieren influir en cómo se realiza su trabajo.",
+    "keywords": ["independencia", "autodirección", "libertad"],
+    "behaviorSigns": [
+      "A menudo sugiere formas alternativas de resolver tareas",
+      "No le gustan las instrucciones detalladas y los planes paso a paso",
+      "Prefiere trabajar de forma independiente",
+      "Puede resistirse a un control demasiado estricto"
+    ],
+    "examplePhrases": [
+      "¿Puedo hacer esto a mi manera?",
+      "Déjame descubrir cómo hacerlo mejor yo mismo",
+      "No necesito instrucciones detalladas"
+    ],
+    "motivators": [
+      "Libertad para elegir métodos de trabajo",
+      "Horario flexible",
+      "Capacidad para tomar decisiones",
+      "Confianza de la gerencia"
+    ],
+    "demotivators": [
+      "Microgestión",
+      "Marcos rígidos sin explicaciones",
+      "Falta de elección en los enfoques de trabajo"
+    ],
+    "theoreticalSource": "Teoría de la Autodeterminación (SDT)"
+  },
+  "competence": {
+    "name": "Competencia",
+    "description": "Búsqueda de maestría y desarrollo de habilidades",
+    "detailedDescription": "Las personas con alta necesidad de competencia buscan el desarrollo continuo y la maestría. Quieren sentirse expertos en su campo y disfrutan superando desafíos complejos.",
+    "keywords": ["maestría", "experiencia", "crecimiento"],
+    "behaviorSigns": [
+      "Estudia activamente nuevas tecnologías y métodos",
+      "Hace muchas preguntas sobre cómo mejorar los resultados",
+      "Asume tareas complejas",
+      "Comparte conocimientos con colegas"
+    ],
+    "examplePhrases": [
+      "¿Cómo podemos hacer esto mejor?",
+      "Quiero entender esto en detalle",
+      "¿Hay cursos sobre este tema?"
+    ],
+    "motivators": [
+      "Aprendizaje y desarrollo",
+      "Tareas complejas interesantes",
+      "Oportunidad de convertirse en experto",
+      "Retroalimentación sobre resultados"
+    ],
+    "demotivators": [
+      "Tareas rutinarias simples",
+      "Falta de oportunidades de crecimiento",
+      "Ignorar la opinión experta"
+    ],
+    "theoreticalSource": "Teoría de la Autodeterminación (SDT)"
+  },
+  "belonging": {
+    "name": "Pertenencia",
+    "description": "Deseo de ser parte de un equipo y tener conexiones significativas",
+    "detailedDescription": "Las personas con alta necesidad de pertenencia valoran el trabajo en equipo y las relaciones de calidad con los colegas. Es importante para ellos sentirse parte del grupo y recibir apoyo social.",
+    "keywords": ["trabajo en equipo", "conexión", "comunidad"],
+    "behaviorSigns": [
+      "Participa activamente en eventos de equipo",
+      "Ofrece ayuda a los colegas",
+      "Muestra interés en la vida personal de los empleados",
+      "Se esfuerza por el consenso en las decisiones"
+    ],
+    "examplePhrases": [
+      "Discutamos esto con todo el equipo",
+      "¿Cómo les va a los demás?",
+      "¿Tal vez deberíamos ayudar a nuestro colega?"
+    ],
+    "motivators": [
+      "Trabajo en equipo",
+      "Eventos corporativos",
+      "Apoyo mutuo",
+      "Comunicación abierta"
+    ],
+    "demotivators": [
+      "Aislamiento del equipo",
+      "Conflictos entre colegas",
+      "Falta de trabajo en equipo"
+    ],
+    "theoreticalSource": "Teoría de la Autodeterminación (SDT) - Relación"
+  },
+  "intrinsic_motivation": {
+    "name": "Motivación Intrínseca",
+    "description": "Trabajar por el significado y el disfrute del proceso",
+    "detailedDescription": "Las personas con fuerte motivación intrínseca trabajan por significado y satisfacción personal. Es importante para ellos ver el valor de sus actividades y la alineación con sus creencias personales.",
+    "keywords": ["propósito", "pasión", "significado"],
+    "behaviorSigns": [
+      "A menudo pregunta sobre el significado y propósito de los proyectos",
+      "Trabaja con entusiasmo en tareas significativas",
+      "Puede perder motivación con trabajo rutinario",
+      "Valora los aspectos creativos de las actividades"
+    ],
+    "examplePhrases": [
+      "¿Por qué estamos haciendo esto?",
+      "¿Cómo ayudará esto a las personas?",
+      "Esto tiene sentido"
+    ],
+    "motivators": [
+      "Comprender el propósito y significado del trabajo",
+      "Alineación con valores personales",
+      "Tareas creativas",
+      "Capacidad de influir en los resultados"
+    ],
+    "demotivators": [
+      "Tareas sin sentido",
+      "Contradicción con valores personales",
+      "Falta de componente creativo"
+    ],
+    "theoreticalSource": "Teoría del Flujo y Teoría de la Autodeterminación"
+  },
+  "achievement": {
+    "name": "Logro",
+    "description": "Motivación por metas y resultados",
+    "detailedDescription": "Las personas motivadas por logros trabajan enérgicamente hacia metas y resultados específicos. Los indicadores medibles de éxito y el reconocimiento de sus logros son importantes para ellos.",
+    "keywords": ["objetivos", "resultados", "éxito"],
+    "behaviorSigns": [
+      "Establece objetivos y plazos claros",
+      "Rastrea el progreso y las métricas",
+      "Se esfuerza por superar resultados anteriores",
+      "Se centra en los resultados finales"
+    ],
+    "examplePhrases": [
+      "¿Cuál es nuestro objetivo para este trimestre?",
+      "¡Estamos adelantados al plan!",
+      "Necesitamos establecer KPI para este proyecto"
+    ],
+    "motivators": [
+      "Objetivos claros medibles",
+      "Informes regulares de progreso",
+      "Elemento competitivo",
+      "Celebrar logros"
+    ],
+    "demotivators": [
+      "Objetivos vagos",
+      "Falta de métricas de éxito",
+      "Cambios constantes de prioridades"
+    ],
+    "theoreticalSource": "Teoría de Metas de Logro"
+  },
+  "recognition": {
+    "name": "Reconocimiento",
+    "description": "Necesidad de estatus y aprobación social",
+    "detailedDescription": "Las personas con necesidad de reconocimiento trabajan por la aprobación de otros y el aumento de su estatus. Es importante para ellos que su contribución sea notada y apreciada.",
+    "keywords": ["estatus", "elogio", "visibilidad"],
+    "behaviorSigns": [
+      "Busca confirmación de la corrección de sus acciones",
+      "Se molesta si el trabajo pasa desapercibido",
+      "Se esfuerza por hablar en público",
+      "Valora premios formales y títulos"
+    ],
+    "examplePhrases": [
+      "¿Crees que lo hice bien?",
+      "Es importante que todos vean nuestro resultado",
+      "Me gustaría recibir comentarios de la gerencia"
+    ],
+    "motivators": [
+      "Gratitud pública",
+      "Premios y certificados",
+      "Promoción",
+      "Mención en noticias corporativas"
+    ],
+    "demotivators": [
+      "Ignorar logros",
+      "Falta de retroalimentación",
+      "Trabajo anónimo"
+    ],
+    "theoreticalSource": "Teoría Cognitiva Social"
+  },
+  "reward": {
+    "name": "Recompensa",
+    "description": "Motivación por recompensas e incentivos",
+    "detailedDescription": "Las personas motivadas por recompensas trabajan activamente por incentivos materiales y no materiales. Valoran la compensación justa por sus esfuerzos.",
+    "keywords": ["incentivos", "bonificaciones", "compensación"],
+    "behaviorSigns": [
+      "Interesado en el sistema de bonos",
+      "Aumenta la actividad antes de períodos de bonificación",
+      "Compara su compensación con colegas",
+      "Motivado por concursos con premios"
+    ],
+    "examplePhrases": [
+      "¿Qué bonificaciones se proporcionan para este proyecto?",
+      "¿Cuándo habrá una revisión salarial?",
+      "¿Por qué se puede obtener una bonificación?"
+    ],
+    "motivators": [
+      "Compensación monetaria justa",
+      "Bonos por desempeño",
+      "Beneficios adicionales",
+      "Premios en concursos corporativos"
+    ],
+    "demotivators": [
+      "Compensación injusta",
+      "Falta de sistema de bonificaciones",
+      "Criterios de bonificación poco claros"
+    ],
+    "theoreticalSource": "Teoría de la Expectativa"
+  },
+  "avoidance": {
+    "name": "Evitación",
+    "description": "Trabajar para evitar consecuencias negativas",
+    "detailedDescription": "Las personas con motivación de evitación trabajan principalmente para prevenir consecuencias desagradables. Son impulsadas por el miedo al fracaso, la crítica o la pérdida del empleo.",
+    "keywords": ["miedo", "prevención", "seguridad"],
+    "behaviorSigns": [
+      "A menudo verifica dos veces los requisitos",
+      "Evita decisiones arriesgadas",
+      "Se esfuerza por cumplir requisitos mínimos",
+      "Se preocupa por posibles errores"
+    ],
+    "examplePhrases": [
+      "¿Qué pasa si no lo termino a tiempo?",
+      "No quiero cometer errores",
+      "Lo principal es no decepcionar al equipo"
+    ],
+    "motivators": [
+      "Requisitos e instrucciones claros",
+      "Apoyo durante las dificultades",
+      "Reducción de riesgos",
+      "Estabilidad de procesos"
+    ],
+    "demotivators": [
+      "Incertidumbre en los requisitos",
+      "Altos riesgos",
+      "Crítica sin apoyo"
+    ],
+    "theoreticalSource": "Teoría del Enfoque Regulador"
+  },
+  "social_pressure": {
+    "name": "Presión Social",
+    "description": "Motivación por conformarse a las expectativas de otros",
+    "detailedDescription": "Las personas motivadas por presión social trabajan para cumplir las expectativas de otros. Es importante para ellos mantener su reputación y no decepcionar a los demás.",
+    "keywords": ["expectativas", "conformidad", "reputación"],
+    "behaviorSigns": [
+      "A menudo interesado en las opiniones de los colegas",
+      "Se adapta a las normas del grupo",
+      "Se preocupa por lo que pensarán los demás",
+      "Trata de no destacar negativamente"
+    ],
+    "examplePhrases": [
+      "¿Qué pensarán los colegas sobre esto?",
+      "Todos lo hacen de esta manera",
+      "No quiero decepcionar las expectativas"
+    ],
+    "motivators": [
+      "Expectativas claras del equipo",
+      "Aprobación de colegas",
+      "Cumplimiento de la cultura corporativa",
+      "Evitar conflictos"
+    ],
+    "demotivators": [
+      "Expectativas contradictorias",
+      "Aislamiento del grupo",
+      "Crítica de colegas"
+    ],
+    "theoreticalSource": "Teoría de la Identidad Social"
+  }
+}

@@ -1,0 +1,1495 @@
+{
+  "effects": {
+    "immediate": "Immediate",
+    "delayed": "Delayed",
+    "longterm": "Long-term"
+  },
+  "viewRecipe": "View Implementation Recipe",
+  "adaptation": {
+    "name": "Adaptation Period",
+    "description": "A week for the team to absorb and adjust to new practices before introducing the next change",
+    "effect": "immediate",
+    "frequency": "As needed",
+    "implementation": "After major changes",
+    "recipe": {
+      "goal": "Allow the team to consolidate changes and prevent change fatigue",
+      "preparation": ["Communicate the importance of adaptation time", "Schedule the pause after significant changes", "Prepare support resources for questions", "Set clear expectations for the adaptation period"],
+      "algorithm": ["Announce the adaptation period and its purpose", "Encourage practice with new processes", "Be available for questions and support", "Collect feedback on the changes", "Plan next steps based on feedback"],
+      "mistakes": ["Introducing new changes too quickly", "Not allowing enough time for adjustment", "Ignoring feedback during adaptation", "Treating adaptation as downtime"],
+      "result": "Smoother change adoption, reduced resistance, better understanding of new practices",
+      "measurement": ["Employee feedback on change readiness", "Adoption rate of new practices", "Questions and support requests volume"],
+      "references": [
+        {
+          "title": "[EN] Change Management: A Guide to Effective Organizational Transition",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-organizational-change",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Science of Change Management",
+          "url": "https://hbr.org/2011/10/the-science-of-organizational",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "public_thanks": {
+    "name": "Public Thanks",
+    "description": "Regular recognition of achievements and creating a culture of mutual recognition",
+    "effect": "immediate",
+    "frequency": "Weekly",
+    "implementation": "Immediately",
+    "recipe": {
+      "goal": "Create a culture of recognition and appreciation",
+      "preparation": ["Set up recognition channels (team meetings, Slack, etc.)", "Define what deserves recognition", "Train managers on giving effective praise", "Create recognition templates if needed"],
+      "algorithm": ["Regularly acknowledge achievements publicly", "Be specific about what was done well", "Encourage peer-to-peer recognition", "Make recognition timely and genuine", "Celebrate both big and small wins"],
+      "mistakes": ["Generic, non-specific praise", "Only recognizing big achievements", "Inconsistent recognition", "Playing favorites", "Forced or insincere appreciation"],
+      "result": "Increased morale, stronger team bonds, motivation through appreciation",
+      "measurement": ["Frequency of public recognition", "Employee satisfaction with recognition", "Peer-to-peer recognition rate"],
+      "references": [
+        {
+          "title": "[EN] The Power of Recognition in the Workplace",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-employee-recognition-programs",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Employee Recognition Can Go a Long Way",
+          "url": "https://www.shrm.org/topics-tools/flagships/all-things-work/employee-recognition-can-go-long-way-but-has-to-be-done-right",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The 5 Red Flags of Peer Recognition Programs",
+          "url": "https://www.shrm.org/executive-network/insights/5-red-flags-peer-recognition-programs",
+          "type": "limitation"
+        }
+      ]
+    }
+  },
+  "one_on_one_meetings": {
+    "name": "One-on-One Meetings",
+    "description": "Regular individual meetings to discuss development and problems",
+    "effect": "immediate",
+    "frequency": "Every 2 weeks",
+    "implementation": "Immediately",
+    "recipe": {
+      "goal": "Build strong manager-employee relationships and address issues proactively",
+      "preparation": ["Schedule recurring meetings", "Create a shared agenda template", "Prepare discussion topics in advance", "Choose a comfortable, private setting"],
+      "algorithm": ["Start with personal check-in", "Discuss current work and challenges", "Talk about development goals", "Address any concerns", "Set action items and next steps"],
+      "mistakes": ["Canceling meetings frequently", "Making it one-sided (manager talking)", "Only discussing tasks, not development", "Not following up on action items", "Being distracted or multitasking"],
+      "result": "Stronger relationships, early problem detection, better alignment, employee development",
+      "measurement": ["Meeting consistency rate", "Employee satisfaction with 1-on-1s", "Action item completion rate"],
+      "references": [
+        {
+          "title": "[EN] Benefits of 1-on-1 Meetings: Research-Backed Insights",
+          "url": "https://www.performyard.com/articles/benefits-of-one-on-one-meetings",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The Complete Guide to One-on-One Meetings",
+          "url": "https://www.qualtrics.com/experience-management/employee/one-on-one-meeting/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Manager Best Practices: One-on-One Meetings",
+          "url": "https://hr.web.baylor.edu/news/story/2023/manager-best-practices-one-one-meetings",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "microlearning": {
+    "name": "Microlearning",
+    "description": "Short 5-10 minute educational modules for continuous development",
+    "effect": "immediate",
+    "frequency": "Daily",
+    "implementation": "1 week",
+    "recipe": {
+      "goal": "Enable continuous learning without overwhelming schedules",
+      "preparation": ["Select or create micro-content library", "Choose delivery platform (email, app, intranet)", "Define learning topics relevant to roles", "Set up tracking system"],
+      "algorithm": ["Deliver daily bite-sized content", "Make content engaging and practical", "Encourage application of learnings", "Rotate topics to maintain interest", "Gather feedback and adjust content"],
+      "mistakes": ["Content too long or complex", "Irrelevant topics", "No time allocated for learning", "Lack of variety", "No follow-up or application"],
+      "result": "Continuous skill development, increased knowledge, learning culture",
+      "measurement": ["Completion rate of modules", "Knowledge retention tests", "Application of learnings in work"],
+      "references": [
+        {
+          "title": "[EN] The Rise of Microlearning: Delivering Training in Small Bites",
+          "url": "https://www.linkedin.com/pulse/rise-microlearning-how-deliver-effective-training-small-bites",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Microlearning Strategies: The Future Of Corporate Training",
+          "url": "https://vouchfor.com/blog/microlearning-strategies-corporate-training",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The 8-Second Attention Span: How Visual Micro-Learning is Reshaping Training",
+          "url": "https://speach.me/blog/the-8-second-attention-span-how-visual-micro-learning-is-reshaping-corporate-training",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "team_building": {
+    "name": "Team Building and Team Activities",
+    "description": "Activities to strengthen interpersonal connections and team spirit",
+    "effect": "immediate",
+    "frequency": "Monthly",
+    "implementation": "1 week",
+    "recipe": {
+      "goal": "Strengthen team bonds and improve collaboration",
+      "preparation": ["Survey team for activity preferences", "Set budget and logistics", "Choose inclusive activities", "Schedule at convenient times", "Communicate purpose clearly"],
+      "algorithm": ["Plan diverse activities (social, creative, active)", "Ensure everyone can participate comfortably", "Mix structured and unstructured time", "Facilitate connections across team members", "Debrief and gather feedback"],
+      "mistakes": ["Mandatory \"fun\"", "Excluding remote team members", "Only competitive activities", "Poor timing (too busy periods)", "One-size-fits-all approach"],
+      "result": "Better relationships, improved communication, stronger team cohesion",
+      "measurement": ["Team satisfaction scores", "Participation rates", "Cross-team collaboration metrics"],
+      "references": [
+        {
+          "title": "[EN] Team Development Interventions: Evidence-Based Approaches",
+          "url": "https://psycnet.apa.org/doiLanding?doi=10.1037/amp0000295",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Team Building and Performance in Organizations",
+          "url": "https://www.mmanc.org/wp-content/uploads/2022/09/Teambuilding_Article_IJME.pdf",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Structure or Nurture: Effects of Team-Building Activities",
+          "url": "https://bibbase.org/network/publication/hastings-jahanbakhsh-karahalios-marinov-bailey-structureornurturetheeffectsofteambuildingactivitiesandteamcompositiononteamoutcomes-2018",
+          "type": "case-study"
+        }
+      ]
+    }
+  },
+  "gamification": {
+    "name": "Gamification",
+    "description": "Implementing game elements in work processes to increase motivation",
+    "effect": "immediate",
+    "frequency": "Constantly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Increase engagement through game mechanics",
+      "preparation": ["Identify processes suitable for gamification", "Design point/badge/level system", "Set up tracking platform", "Define rewards and recognition"],
+      "algorithm": ["Launch with clear rules and goals", "Track progress visibly", "Celebrate achievements", "Keep it balanced and fair", "Iterate based on engagement"],
+      "mistakes": ["Over-complicating the system", "Unfair competition", "Neglecting intrinsic motivation", "No meaningful rewards", "Making everything a game"],
+      "result": "Increased engagement, friendly competition, measurable progress",
+      "measurement": ["Participation rate", "Task completion speed", "Employee engagement scores"],
+      "references": [
+        {
+          "title": "[EN] How Gamification Can Boost Employee Engagement",
+          "url": "https://hbr.org/2024/03/how-gamification-can-boost-employee-engagement",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Does the Dark Side of Gamification Outweigh the Benefits?",
+          "url": "https://qstream.com/blog/does-the-dark-side-of-gamification-in-the-workplace-outweigh-the-benefits-we-think-not/",
+          "type": "limitation"
+        },
+        {
+          "title": "[EN] Uncovering the Dark Side of Gamification at Work",
+          "url": "https://ideas.repec.org/a/eee/jbrese/v122y2021icp256-269.html",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "challenges_competitions": {
+    "name": "Challenges and Competitions",
+    "description": "Short competitive tasks for motivation through goal achievement",
+    "effect": "immediate",
+    "frequency": "Monthly",
+    "implementation": "1 week",
+    "recipe": {
+      "goal": "Drive performance through friendly competition",
+      "preparation": ["Define challenge objectives and rules", "Set fair criteria and prizes", "Ensure challenges align with goals", "Communicate benefits clearly"],
+      "algorithm": ["Launch challenge with excitement", "Track and display leaderboards", "Provide regular updates", "Celebrate winners publicly", "Gather feedback for next challenge"],
+      "mistakes": ["Unrealistic goals", "Only rewarding winners", "Creating toxic competition", "Lack of transparency", "Ignoring team collaboration"],
+      "result": "Increased productivity, motivation boost, skill development",
+      "measurement": ["Participation rate", "Performance metrics during challenge", "Post-challenge momentum"],
+      "references": [
+        {
+          "title": "[EN] Goal-Setting Theory and Performance Management",
+          "url": "https://psycnet.apa.org/record/2002-02666-005",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Competition in the Workplace: Pros and Cons",
+          "url": "https://hbr.org/2017/03/when-a-friendly-workplace-competition-turns-toxic",
+          "type": "limitation"
+        }
+      ]
+    }
+  },
+  "flexible_work_formats": {
+    "name": "Flexible Work Formats",
+    "description": "Providing autonomy in choosing where, when and how to work",
+    "effect": "immediate",
+    "frequency": "Constantly",
+    "implementation": "1 week",
+    "recipe": {
+      "goal": "Empower employees with work-life balance through flexibility",
+      "preparation": ["Define flexibility boundaries and core hours", "Set up remote work infrastructure", "Train managers on trust-based management", "Create clear communication protocols"],
+      "algorithm": ["Announce flexibility policy", "Set expectations for availability", "Focus on outcomes, not hours", "Regular check-ins on what's working", "Adjust policy based on feedback"],
+      "mistakes": ["No clear guidelines", "Micro-managing remote workers", "Inconsistent application", "Ignoring collaboration needs", "Assuming everyone wants same flexibility"],
+      "result": "Better work-life balance, increased autonomy, higher satisfaction",
+      "measurement": ["Employee satisfaction with flexibility", "Productivity metrics", "Retention rates"],
+      "references": [
+        {
+          "title": "[EN] Hybrid Work is a Win-Win-Win for Companies and Workers",
+          "url": "https://news.stanford.edu/stories/2024/06/hybrid-work-is-a-win-win-win-for-companies-workers",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Seven Truths About Hybrid Work and Productivity",
+          "url": "https://sloanreview.mit.edu/article/seven-truths-about-hybrid-work-and-productivity/",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Four Principles to Ensure Hybrid Work Is Productive Work",
+          "url": "https://sloanreview.mit.edu/article/four-principles-to-ensure-hybrid-work-is-productive-work/",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "hackathons_innovation_days": {
+    "name": "Hackathons and Innovation Days",
+    "description": "Intensive creative sessions to stimulate innovation",
+    "effect": "immediate",
+    "frequency": "Quarterly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Generate innovative ideas and solutions through intensive creative sessions",
+      "preparation": ["Define theme or problem statement", "Set aside dedicated time (1-2 days)", "Provide necessary resources and tools", "Form diverse teams", "Arrange space and logistics"],
+      "algorithm": ["Kick off with inspiring challenge presentation", "Teams brainstorm and develop prototypes", "Provide mentoring and resources during event", "Present solutions to judges/stakeholders", "Implement winning ideas or promising concepts"],
+      "mistakes": ["No follow-through on ideas", "Too rigid structure", "Unrealistic time constraints", "Lack of resources", "Not involving diverse perspectives"],
+      "result": "Innovative solutions, cross-team collaboration, creative energy",
+      "measurement": ["Number of ideas generated", "Ideas implemented post-event", "Employee engagement during event"],
+      "references": [
+        {
+          "title": "[EN] The Power of Hackathons in Corporate Innovation",
+          "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/unlocking-success-in-digital-transformations",
+          "type": "case-study"
+        },
+        {
+          "title": "[EN] Innovation Strategies: Unpacking Google's 20% Time Policy",
+          "url": "https://www.danaconnect.com/the-power-of-dedicated-innovation-time-unpacking-googles-20-time-policy/",
+          "type": "case-study"
+        }
+      ]
+    }
+  },
+  "early_warning_system": {
+    "name": "Early Warning System",
+    "description": "Creating transparent risk monitoring system and early warning about potential problems",
+    "effect": "immediate",
+    "frequency": "Weekly",
+    "implementation": "1-2 weeks",
+    "recipe": {
+      "goal": "Detect and address problems before they escalate",
+      "preparation": ["Define key indicators to monitor", "Set up monitoring dashboard", "Establish escalation protocols", "Train team on recognizing warning signs"],
+      "algorithm": ["Regularly review key indicators", "Encourage open reporting of concerns", "Investigate warning signals quickly", "Take preventive action", "Document and learn from near-misses"],
+      "mistakes": ["Ignoring early signals", "Punishing messengers", "No clear escalation path", "Analysis paralysis", "Crying wolf too often"],
+      "result": "Proactive problem-solving, reduced crises, better risk management",
+      "measurement": ["Number of issues caught early", "Crisis frequency reduction", "Response time to warnings"],
+      "references": [
+        {
+          "title": "[EN] Early Warning Systems in Organizations",
+          "url": "https://hbr.org/2009/04/early-warning-systems",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Predictive Analytics for Risk Management",
+          "url": "https://sloanreview.mit.edu/article/using-predictive-analytics-to-improve-enterprise-risk-management/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "structured_crisis_support": {
+    "name": "Structured Crisis Support",
+    "description": "Clear support system in periods of uncertainty through buddy system and transparent communication",
+    "effect": "immediate",
+    "frequency": "As needed",
+    "implementation": "1-2 weeks",
+    "recipe": {
+      "goal": "Provide employees with support during uncertainty and crises",
+      "preparation": ["Create buddy system (mutual support pairs)", "Develop crisis communication protocols", "Train managers to recognize crisis signals", "Prepare support resources (counselors, EAP programs)"],
+      "algorithm": ["Regularly monitor team state through surveys and meetings", "When crisis detected: activate buddy system", "Provide transparent communication about the situation", "Give access to support resources", "Conduct debrief after crisis"],
+      "mistakes": ["Ignoring early stress signals", "Insufficient communication transparency", "Lack of trained support specialists", "Stigmatizing help-seeking behavior"],
+      "result": "Reduced stress levels, faster recovery after crises, increased trust",
+      "measurement": ["Team stress levels (surveys)", "Recovery speed of productivity", "Frequency of support resource usage"],
+      "references": [
+        {
+          "title": "[EN] Crisis Management and Employee Support",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-organizational-change",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Building Organizational Resilience",
+          "url": "https://hbr.org/2020/07/how-to-build-a-resilient-organization",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "career_path_development": {
+    "name": "Career Path Development",
+    "description": "Structured career growth plans and development opportunities",
+    "effect": "delayed",
+    "frequency": "Quarterly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Create transparent career growth paths for employees",
+      "preparation": ["Develop career tracks for each role", "Define criteria and competencies for each level", "Create system for assessing current employee level", "Prepare resources for skill development"],
+      "algorithm": ["Meet with employees to discuss career goals", "Assess current level and identify gaps", "Create individual development plan", "Review progress quarterly", "Celebrate achievement of new levels"],
+      "mistakes": ["Unrealistic promotion timelines", "Focus only on vertical growth", "Insufficient development support", "Opaque promotion criteria"],
+      "result": "Better retention, clear career prospects, targeted development",
+      "measurement": ["Percentage of employees with career plans", "Key talent retention rate", "Internal mobility (promotions)"],
+      "references": [
+        {
+          "title": "[EN] Career Development Gaps Frequently Drive Employee Turnover",
+          "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/career-development-gaps-frequently-drive-employee-turnover",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Empowering Employees Through Career Development Strategies",
+          "url": "https://www.shrm.org/topics-tools/news/hr-quarterly/a-path-forward",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Role of Career Development Programs in Employee Retention",
+          "url": "https://vorecol.com/blogs/blog-the-role-of-career-development-programs-in-employee-retention-9721",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "leadership_development_programs": {
+    "name": "Leadership Development Programs",
+    "description": "Training and mentoring for future leaders",
+    "effect": "delayed",
+    "frequency": "Biannual",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Develop leadership competencies in potential and current leaders",
+      "preparation": ["Identify potential leaders", "Develop training program (internal/external)", "Assign mentors from top management", "Prepare practical projects for applying skills"],
+      "algorithm": ["Conduct leadership competency assessment", "Launch training modules (communication, strategy, management)", "Organize mentoring sessions", "Provide opportunities to lead real projects", "Gather feedback and adjust program"],
+      "mistakes": ["Theory-only focus without practice", "No opportunities to apply skills", "Ignoring individual leadership styles", "Insufficient mentor support"],
+      "result": "Readiness for leadership roles, improved management quality, reduced external hiring dependency",
+      "measurement": ["Percentage of graduates promoted", "Leadership competency scores before/after", "Team satisfaction with new leaders"],
+      "references": [
+        {
+          "title": "[EN] Leadership Development Best Practices",
+          "url": "https://www.ccl.org/articles/leading-effectively-articles/top-6-leadership-development-best-practices/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The State of Leadership Development",
+          "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-state-of-organizations-2023",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "wellness_programs": {
+    "name": "Wellness Programs",
+    "description": "Comprehensive employee health and wellbeing initiatives",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Support physical and mental health of employees",
+      "preparation": ["Survey wellness needs", "Choose focus areas (fitness, mental health, nutrition)", "Find partners or create internal programs", "Develop participation incentive system"],
+      "algorithm": ["Launch basic wellness initiatives (gym, meditation)", "Organize educational sessions about health", "Offer flexible time for wellness activities", "Regularly collect feedback and expand program", "Celebrate wellness achievements"],
+      "mistakes": ["One-size-fits-all approach", "Focus only on physical health", "Insufficient time to participate", "Lack of leadership support"],
+      "result": "Reduced sick days, increased energy and productivity, improved morale",
+      "measurement": ["Program participation level", "Number of sick days", "Employee health self-assessment"],
+      "references": [
+        {
+          "title": "[EN] Why Corporate Wellness Programs Are Worth Every Penny in 2025",
+          "url": "https://www.infeedo.ai/blog/corporate-wellness-programs-worth-every-penny-2025",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The ROI of Employee Wellbeing: How Workplace Wellness Impacts the Bottom Line",
+          "url": "https://www.westernracquet.com/blog/how-workplace-wellness-impacts-the-bottom-line",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Value on Investment of Workplace Wellness Programs",
+          "url": "https://transamericainstitute.org/research/publications/details/value-on-investment-of-workplace-wellness-programs",
+          "type": "case-study"
+        }
+      ]
+    }
+  },
+  "mentoring_programs": {
+    "name": "Mentoring Programs",
+    "description": "Structured mentoring relationships for professional development",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Accelerate professional development through experience transfer",
+      "preparation": ["Define criteria for selecting mentors and mentees", "Train mentors on mentoring fundamentals", "Create structure for mentoring sessions", "Prepare mentoring agreement"],
+      "algorithm": ["Match mentors and mentees by goals and competencies", "Organize kickoff meeting to set goals", "Conduct regular sessions (every 2 weeks)", "Check progress monthly", "After 6 months: evaluate results and decide on continuation"],
+      "mistakes": ["Mismatched mentor-mentee pairs", "Lack of clear mentoring goals", "Irregular meetings", "Focus on tasks instead of development"],
+      "result": "Accelerated employee development, knowledge transfer, strengthened culture",
+      "measurement": ["Achievement of mentee development goals", "Mentor and mentee satisfaction", "Percentage of mentees promoted"],
+      "references": [
+        {
+          "title": "[EN] Career Benefits Associated With Mentoring: A Meta-Analysis",
+          "url": "https://www.researchgate.net/publication/8881166_Career_Benefits_Associated_With_Mentoring_for_Proteges_A_Meta-Analysis",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The Effectiveness of Mentoring Programs in Corporate Settings",
+          "url": "https://members.bestbusinesscoach.ca/wp-content/uploads/2022/11/The-effectiveness-of-mentoring-programs-in-corporate-settings-A-meta-analytical-review-of-the-literature.pdf",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Why Does Mentoring Work? The Role of Perceived Organizational Support",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855142/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "expert_board": {
+    "name": "Expert Board",
+    "description": "Creating internal expert council for knowledge sharing and decision making",
+    "effect": "delayed",
+    "frequency": "Monthly",
+    "implementation": "1-2 months",
+    "recipe": {
+      "goal": "Create system for utilizing internal expertise to solve problems and share knowledge",
+      "preparation": ["Identify key areas of expertise in company", "Form pool of experts for each area", "Create process for requesting expert opinion", "Develop expert motivation system (recognition, bonuses, development)"],
+      "algorithm": ["Announce launch of expert board and request submission process", "Organize regular expert sessions (weekly or on-demand)", "Document expert decisions and recommendations", "Track implementation of expert recommendations", "Publish successful case studies of using expert board"],
+      "mistakes": ["Overloading experts with requests without prioritization", "Lack of recognition for expert contributions", "Ignoring expert board recommendations", "Closed process, no feedback loop"],
+      "result": "Effective use of internal expertise, quick resolution of complex problems, knowledge sharing culture",
+      "measurement": ["Number of expert board requests", "Percentage of implemented recommendations", "Requestor and expert satisfaction"],
+      "references": [
+        {
+          "title": "[EN] Building Internal Expert Networks",
+          "url": "https://sloanreview.mit.edu/article/how-to-build-a-strategic-network/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Power of Expert Networks in Organizations",
+          "url": "https://hbr.org/2007/09/the-right-way-to-use-experts",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "peer_learning": {
+    "name": "Peer Learning",
+    "description": "Structured peer-to-peer learning and knowledge exchange sessions",
+    "effect": "delayed",
+    "frequency": "Weekly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Create culture of horizontal learning where employees teach each other",
+      "preparation": ["Survey skills: who can teach what and who wants to learn what", "Create platform or knowledge base for registering and finding sessions", "Develop learning formats (masterclasses, workshops, pair learning)", "Set up motivation system for teachers (recognition, points, bonuses)"],
+      "algorithm": ["Launch platform and first sessions from enthusiasts", "Regularly publish schedule of upcoming sessions", "Collect feedback after each session", "Reward active participants (both teachers and learners)", "Scale successful formats, improve ineffective ones"],
+      "mistakes": ["Forced learning without considering interests", "No time in work schedule for participation", "Ignoring teaching quality", "Lack of recognition for teachers"],
+      "result": "Knowledge sharing culture, skill development, stronger connections",
+      "measurement": ["Number of sessions held", "Participation rate", "Skills acquired through peer learning"],
+      "references": [
+        {
+          "title": "[EN] Peer Learning: 10 Benefits of Peer Collaboration in the Workplace",
+          "url": "https://www.togetherplatform.com/blog/peer-learning-benefits",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Peer Learning in Teams and Work Performance: Evidence from a Randomized Field Experiment",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S016726812300015X",
+          "type": "research"
+        },
+        {
+          "title": "[EN] What Makes Peer Collaborative Problem Solving Productive",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1747938X2300060X",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "intervision": {
+    "name": "Intervision",
+    "description": "Peer consultation sessions for professional problem-solving and development",
+    "effect": "delayed",
+    "frequency": "Bi-weekly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Enable peer consultation for solving professional challenges",
+      "preparation": ["Form intervision groups (5-8 people with similar roles)", "Train on intervision methodology", "Set schedule and ground rules", "Create psychological safety guidelines"],
+      "algorithm": ["One person presents their challenge", "Group asks clarifying questions", "Brainstorm solutions together", "Challenge owner reflects and chooses path forward", "Follow up on outcomes in next session"],
+      "mistakes": ["Turning into complaint sessions", "Giving advice instead of asking questions", "Lack of confidentiality", "No follow-through on solutions"],
+      "result": "Better problem-solving, peer support, professional development",
+      "measurement": ["Number of challenges solved", "Participant satisfaction", "Quality of solutions implemented"],
+      "references": [
+        {
+          "title": "[EN] Intervision: Peer Consultation for Professional Development",
+          "url": "https://www.researchgate.net/publication/228356448_Intervision_Peer_consultation_for_professional_development",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Collaborative Problem-Solving in Organizations",
+          "url": "https://sloanreview.mit.edu/article/the-secrets-of-great-teamwork/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "project_retrospectives": {
+    "name": "Project Retrospectives",
+    "description": "Structured reflection sessions to learn from project experiences",
+    "effect": "delayed",
+    "frequency": "After each project",
+    "implementation": "1 week",
+    "recipe": {
+      "goal": "Learn from project experiences to improve future performance",
+      "preparation": ["Schedule retrospective within 1 week of project end", "Choose facilitator (ideally external to team)", "Prepare data (metrics, timeline, feedback)", "Create safe space for honest discussion"],
+      "algorithm": ["Review project goals and outcomes", "Discuss what went well", "Identify what could be improved", "Analyze root causes of issues", "Create action items for future projects"],
+      "mistakes": ["Blame culture instead of learning focus", "No follow-through on insights", "Skipping retrospectives when busy", "Only focusing on problems", "Not documenting learnings"],
+      "result": "Continuous improvement, team learning, better future projects",
+      "measurement": ["Action items implemented", "Improvement in similar future projects", "Team satisfaction with retrospectives"],
+      "references": [
+        {
+          "title": "[EN] Making Your Sprint Retrospectives More Effective",
+          "url": "https://www.scrum.org/resources/making-your-sprint-retrospectives-more-effective",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Agile Retrospectives: What Went Well? What Didn't Go Well?",
+          "url": "https://arxiv.org/abs/2504.11780",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Understanding How Agile Teams Reach Effectiveness",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1053482224000469",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "hobby_clubs": {
+    "name": "Hobby Clubs",
+    "description": "Interest-based clubs to build community and develop diverse skills",
+    "effect": "delayed",
+    "frequency": "Weekly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Build community through shared interests outside of work tasks",
+      "preparation": ["Survey employee interests", "Provide space and basic resources", "Set guidelines for club formation", "Allocate time during work hours if possible"],
+      "algorithm": ["Launch first clubs based on popular interests", "Support clubs with resources and visibility", "Allow organic growth of new clubs", "Celebrate club achievements", "Enable cross-pollination between clubs"],
+      "mistakes": ["Making it too work-related", "No time or resources for clubs", "Only supporting certain types of clubs", "Forcing participation"],
+      "result": "Stronger community, diverse skill development, improved well-being",
+      "measurement": ["Number of active clubs", "Participation rate", "Cross-team connections formed"],
+      "references": [
+        {
+          "title": "[EN] The Benefits of Employee Resource Groups",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/understanding-employee-resource-groups",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Building Community Through Shared Interests",
+          "url": "https://hbr.org/2019/03/the-power-of-small-wins",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "safe_mistakes_program": {
+    "name": "Safe Mistakes Program",
+    "description": "Creating psychological safety for learning from failures and experimentation",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Create culture where mistakes are learning opportunities",
+      "preparation": ["Leadership commitment to learning from failures", "Define boundaries between acceptable and unacceptable mistakes", "Create failure-sharing formats", "Train managers on responding to mistakes constructively"],
+      "algorithm": ["Share failures openly, starting from leadership", "Analyze mistakes for systemic lessons", "Celebrate learning from failures", "Remove punishment for honest mistakes", "Document and share insights"],
+      "mistakes": ["Punishing honest mistakes", "No boundaries on acceptable risk", "Turning into excuse-making culture", "Not actually learning from failures"],
+      "result": "Innovation culture, reduced fear, faster learning, psychological safety",
+      "measurement": ["Number of mistakes shared openly", "Speed of problem resolution", "Innovation metrics"],
+      "references": [
+        {
+          "title": "[EN] The Fearless Organization: Creating Psychological Safety",
+          "url": "https://www.library.hbs.edu/working-knowledge/four-steps-to-build-the-psychological-safety-that-high-performing-teams-need-today",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Google's Project Aristotle: Understanding Team Effectiveness",
+          "url": "https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Amy Edmondson on Psychological Safety",
+          "url": "https://psychsafety.com/googles-project-aristotle/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "skill_exchange_marketplace": {
+    "name": "Skill Exchange Marketplace",
+    "description": "Internal platform for employees to teach and learn skills from each other",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Enable peer-to-peer skill sharing through internal marketplace",
+      "preparation": ["Create platform for listing and requesting skills", "Survey employee skills and learning interests", "Set up crediting/recognition system", "Develop guidelines for skill exchange"],
+      "algorithm": ["Launch platform with initial skill listings", "Match skill teachers with learners", "Schedule exchange sessions", "Track and recognize contributions", "Showcase successful exchanges"],
+      "mistakes": ["No time allocated for skill exchange", "Unequal value exchange", "Platform too complex", "Lack of quality control"],
+      "result": "Democratized learning, diverse skill development, stronger connections",
+      "measurement": ["Number of skill exchanges completed", "Skills acquired through platform", "User satisfaction ratings"],
+      "references": [
+        {
+          "title": "[EN] The Effectiveness of Knowledge-Sharing Techniques",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10988883/",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Peer-to-Peer Learning in the Workplace",
+          "url": "https://www.togetherplatform.com/blog/peer-learning-benefits",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "skills_development": {
+    "name": "Skills Development Programs",
+    "description": "Formal training and certification programs",
+    "effect": "delayed",
+    "frequency": "Quarterly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Systematically develop employee skills through formal programs",
+      "preparation": ["Identify skills gaps through assessments", "Select or create training programs", "Allocate budget and time", "Define success criteria"],
+      "algorithm": ["Conduct needs assessment", "Enroll employees in relevant programs", "Provide dedicated learning time", "Support certification processes", "Apply new skills to work"],
+      "mistakes": ["Training not relevant to work", "No time to apply learning", "One-time training without follow-up", "Ignoring different learning styles"],
+      "result": "Enhanced capabilities, improved performance, career advancement",
+      "measurement": ["Skills acquired/certified", "Application of skills in work", "Performance improvement metrics"],
+      "references": [
+        {
+          "title": "[EN] Report: Employers Reap Benefits of Employee Training When Done Right",
+          "url": "https://www.shrm.org/topics-tools/news/organizational-employee-development/report-employers-reap-benefits-employee-training-done-right",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The ROI of Employee Training and Development",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/developing-employees",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "rotation_shadowing": {
+    "name": "Job Rotation and Shadowing",
+    "description": "Exposing employees to different roles and departments",
+    "effect": "delayed",
+    "frequency": "Every 6 months",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Broaden perspectives through exposure to different roles",
+      "preparation": ["Identify rotation opportunities", "Secure department buy-in", "Create rotation schedules", "Define learning objectives"],
+      "algorithm": ["Match employees with rotation opportunities", "Set clear expectations and goals", "Provide orientation to new area", "Regular check-ins during rotation", "Debrief and apply insights"],
+      "mistakes": ["No clear learning goals", "Treating as vacation from real work", "Inadequate preparation", "Not leveraging insights afterward"],
+      "result": "Broader understanding, cross-functional collaboration, versatility",
+      "measurement": ["Number of rotations completed", "Cross-functional project participation", "Employee versatility scores"],
+      "references": [
+        {
+          "title": "[EN] Understanding Job Rotation: Benefits for Development and Growth",
+          "url": "https://www.knowledgecity.com/blog/understanding-job-rotation-benefits-for-development-and-growth/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Cross-Training Employees: Top Benefits and Plans",
+          "url": "https://www.docebo.com/learning-network/blog/cross-training-employees/",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Job Rotation: Types, Applications, Benefits, Challenges",
+          "url": "https://www.walkme.com/blog/job-rotation/",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "autonomy_projects": {
+    "name": "Autonomy in Projects",
+    "description": "Allowing employees to choose their projects and approaches",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Increase motivation through autonomy in work choices",
+      "preparation": ["Define boundaries of autonomy", "Create project selection process", "Set outcome expectations", "Train managers on autonomous management"],
+      "algorithm": ["Offer project choices where possible", "Let employees define their approach", "Focus on outcomes, not methods", "Provide support when requested", "Review and celebrate results"],
+      "mistakes": ["Micromanaging despite stated autonomy", "No guidance or support", "Unclear expectations", "Limiting autonomy to unimportant work"],
+      "result": "Higher motivation, better creativity, ownership mindset",
+      "measurement": ["Employee satisfaction with autonomy", "Project outcomes quality", "Innovation generated"],
+      "references": [
+        {
+          "title": "[EN] Self-Determination Theory in Work Organizations",
+          "url": "https://selfdeterminationtheory.org/wp-content/uploads/2017/03/2017_DeciOlafsenRyan_annurev-orgpsych.pdf",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Self-Determination Theory and Workplace Outcomes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11200516/",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The Facilitation of Intrinsic Motivation and Self-Determination",
+          "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "innovation_time": {
+    "name": "Innovation Time",
+    "description": "Dedicated time for personal projects and experimentation",
+    "effect": "delayed",
+    "frequency": "Weekly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Foster innovation through dedicated experimentation time",
+      "preparation": ["Allocate percentage of work time (e.g., 10%)", "Set guidelines for innovation projects", "Create process for sharing results", "Secure leadership commitment"],
+      "algorithm": ["Protect innovation time from other demands", "Let employees pursue their ideas", "Provide resources and support", "Share innovations across organization", "Implement promising ideas"],
+      "mistakes": ["Time consistently overridden by urgent work", "No support or resources", "No path from idea to implementation", "Only allowing work-related innovation"],
+      "result": "Innovation pipeline, employee creativity, breakthrough ideas",
+      "measurement": ["Innovation time utilization rate", "Ideas generated and implemented", "Impact of innovations"],
+      "references": [
+        {
+          "title": "[EN] Google's 20% Time Program: A Massive Success and Cautionary Tale",
+          "url": "https://ideawake.com/googles-20-time-program-a-massive-success-and-a-cautionary-tale/",
+          "type": "case-study"
+        },
+        {
+          "title": "[EN] The Power of Dedicated Innovation Time",
+          "url": "https://www.danaconnect.com/the-power-of-dedicated-innovation-time-unpacking-googles-20-time-policy/",
+          "type": "case-study"
+        },
+        {
+          "title": "[EN] Google Couldn't Kill 20 Percent Time Even if It Wanted To",
+          "url": "https://www.wired.com/2013/08/20-percent-time-will-never-die/",
+          "type": "limitation"
+        }
+      ]
+    }
+  },
+  "knowledge_sharing": {
+    "name": "Knowledge Sharing Sessions",
+    "description": "Regular sessions where employees share expertise",
+    "effect": "delayed",
+    "frequency": "Bi-weekly",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Build collective knowledge through regular sharing",
+      "preparation": ["Set regular schedule", "Create signup process for presenters", "Choose format (lunch & learn, demos, etc.)", "Promote sessions internally"],
+      "algorithm": ["Employee presents their expertise area", "Interactive Q&A and discussion", "Document key takeaways", "Make recordings available", "Encourage follow-up conversations"],
+      "mistakes": ["Making presentations too formal/stressful", "No variety in topics", "Poor attendance", "Not recording or documenting"],
+      "result": "Shared knowledge, reduced silos, continuous learning",
+      "measurement": ["Number of sessions held", "Attendance rates", "Knowledge application"],
+      "references": [
+        {
+          "title": "[EN] The Value of Knowledge Sharing Sessions",
+          "url": "https://bloomfire.com/blog/knowledge-sharing-sessions/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Knowledge Sharing Practices and the Learning Organization",
+          "url": "https://www.researchgate.net/publication/281034997_Knowledge_Sharing_Practices_and_the_Learning_Organization_A_Study",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Rethinking the Role of Knowledge Sharing on Organizational Performance",
+          "url": "https://link.springer.com/article/10.1007/s13132-024-02354-5",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "cross_functional_projects": {
+    "name": "Cross-Functional Projects",
+    "description": "Collaborative projects across different departments",
+    "effect": "delayed",
+    "frequency": "Quarterly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Break down silos through cross-departmental collaboration",
+      "preparation": ["Identify projects needing multiple departments", "Form diverse teams", "Clarify roles and responsibilities", "Provide collaboration tools"],
+      "algorithm": ["Kick off with shared project goals", "Regular cross-functional meetings", "Leverage diverse perspectives", "Address conflicts constructively", "Celebrate team success"],
+      "mistakes": ["Unclear leadership and accountability", "Department priorities overriding project", "Poor communication", "Not valuing diverse viewpoints"],
+      "result": "Reduced silos, better solutions, stronger relationships",
+      "measurement": ["Cross-functional projects completed", "Quality of outcomes", "Inter-department collaboration scores"],
+      "references": [
+        {
+          "title": "[EN] Breaking Down Silos Through Cross-Functional Collaboration",
+          "url": "https://hbr.org/2019/05/cross-silo-leadership",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Benefits and Challenges of Cross-Functional Teams",
+          "url": "https://sloanreview.mit.edu/article/cross-functional-teams-the-power-and-the-peril/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "employee_wellness": {
+    "name": "Employee Wellness Programs",
+    "description": "Comprehensive health and wellness initiatives",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Support holistic employee health and well-being",
+      "preparation": ["Survey wellness needs and interests", "Choose wellness focus areas", "Partner with wellness providers", "Allocate budget and time"],
+      "algorithm": ["Launch diverse wellness offerings", "Make participation easy and flexible", "Provide incentives for participation", "Regularly refresh programs", "Measure impact on well-being"],
+      "mistakes": ["One-size-fits-all programs", "No time for participation", "Only physical wellness focus", "Lack of privacy"],
+      "result": "Healthier employees, reduced absenteeism, improved energy",
+      "measurement": ["Participation rates", "Health indicators", "Employee well-being scores"],
+      "references": [
+        {
+          "title": "[EN] Why Corporate Wellness Programs Are Worth Every Penny",
+          "url": "https://www.infeedo.ai/blog/corporate-wellness-programs-worth-every-penny-2025",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The ROI of Employee Wellbeing",
+          "url": "https://www.westernracquet.com/blog/how-workplace-wellness-impacts-the-bottom-line",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "performance_bonus": {
+    "name": "Performance-Based Bonuses",
+    "description": "Financial rewards tied to individual and team performance",
+    "effect": "delayed",
+    "frequency": "Quarterly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Motivate high performance through financial incentives",
+      "preparation": ["Define clear performance metrics", "Set bonus structure and criteria", "Ensure fairness and transparency", "Communicate program clearly"],
+      "algorithm": ["Set performance goals", "Track progress regularly", "Evaluate performance objectively", "Distribute bonuses fairly", "Review and adjust program"],
+      "mistakes": ["Opaque criteria", "Unrealistic targets", "Delayed payments", "Individual focus undermining teamwork"],
+      "result": "Improved performance, clear goal alignment, financial motivation",
+      "measurement": ["Performance metrics achievement", "Employee satisfaction with bonus program", "ROI of bonus program"],
+      "references": [
+        {
+          "title": "[EN] Intrinsic Motivation and Extrinsic Incentives Jointly Predict Performance",
+          "url": "https://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf",
+          "type": "research"
+        },
+        {
+          "title": "[EN] On What Motivates Us: Intrinsic vs Extrinsic Motivation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9340849/",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The Effect of Reward Systems on Motivation",
+          "url": "https://rsisinternational.org/journals/ijriss/articles/the-effect-of-reward-systems-on-motivation-and-employee-performance-among-technical-universities/",
+          "type": "limitation"
+        }
+      ]
+    }
+  },
+  "clear_expectations": {
+    "name": "Clear Expectations and Boundaries",
+    "description": "Transparent guidelines and performance standards",
+    "effect": "delayed",
+    "frequency": "Ongoing",
+    "implementation": "2 weeks",
+    "recipe": {
+      "goal": "Reduce ambiguity through clear expectations",
+      "preparation": ["Document role expectations", "Define performance standards", "Clarify decision-making authority", "Create communication guidelines"],
+      "algorithm": ["Communicate expectations clearly", "Ensure mutual understanding", "Reference expectations in feedback", "Update as roles evolve", "Address misalignments quickly"],
+      "mistakes": ["Vague or changing expectations", "Assuming understanding without checking", "No documentation", "Conflicting messages"],
+      "result": "Reduced confusion, better performance, accountability",
+      "measurement": ["Employee clarity on expectations", "Performance against standards", "Conflict reduction"],
+      "references": [
+        {
+          "title": "[EN] Goal-Setting Theory and Task Performance",
+          "url": "https://psycnet.apa.org/record/1991-97574-000",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Setting Clear Expectations: A Manager's Guide",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-for-employee-retention",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "company_values": {
+    "name": "Company Values and Mission Alignment",
+    "description": "Connecting individual work to organizational purpose",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Connect employees to organizational purpose and values",
+      "preparation": ["Define/refine company values and mission", "Create stories demonstrating values", "Train leaders on values communication", "Integrate values into processes"],
+      "algorithm": ["Communicate values consistently", "Recognize values-aligned behavior", "Make decisions transparently based on values", "Hire and promote based on values fit", "Regularly reinforce through storytelling"],
+      "mistakes": ["Values as wall decorations only", "Leadership not modeling values", "No consequences for values violations", "Generic, uninspiring values"],
+      "result": "Stronger culture, aligned decision-making, meaningful work",
+      "measurement": ["Employee connection to mission", "Values-based decision frequency", "Cultural strength scores"],
+      "references": [
+        {
+          "title": "[EN] Purpose-Driven Transformation: Aligning Organizational Culture with Values",
+          "url": "https://www.researchgate.net/publication/385939679_Purpose-Driven_Transformation_Aligning_Organizational_Culture_with_Values_and_Mission",
+          "type": "research"
+        },
+        {
+          "title": "[EN] How to Align Employees with Company Values",
+          "url": "https://www.betterworks.com/magazine/how-to-align-employees-with-company-values/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Purpose and Purposefulness at Work",
+          "url": "https://www.proquest.com/openview/25c087ad72501dd083c1cebd3ab07de9/1",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "social_impact": {
+    "name": "Social Impact Initiatives",
+    "description": "Company-sponsored community service and social responsibility",
+    "effect": "longterm",
+    "frequency": "Quarterly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Create meaning through social contribution",
+      "preparation": ["Identify causes aligned with values", "Partner with nonprofits", "Set participation goals", "Allocate resources"],
+      "algorithm": ["Offer volunteer opportunities", "Support employee-led initiatives", "Share impact stories", "Integrate into company identity", "Measure social outcomes"],
+      "mistakes": ["Superficial involvement", "No employee choice", "One-time events only", "Lack of authenticity"],
+      "result": "Purpose-driven culture, community impact, employee pride",
+      "measurement": ["Participation rates", "Hours contributed", "Social impact metrics"],
+      "references": [
+        {
+          "title": "[EN] Purpose at Work: CSR's Impact on Employee Engagement",
+          "url": "https://benevity.com/blog/measuring-csr-impact-on-employee-engagement-workforce-planning",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The Business Case for Social Impact: A Cisco Case Study",
+          "url": "https://benevity.com/research/the-business-case-for-social-impact",
+          "type": "case-study"
+        },
+        {
+          "title": "[EN] Engaging Employees through Corporate Social Responsibility Programs",
+          "url": "https://www.academia.edu/44334830/Engaging_Employees_through_Corporate_Social_Responsibility_Programs",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "ownership_equity": {
+    "name": "Ownership and Equity Programs",
+    "description": "Stock options and profit-sharing arrangements",
+    "effect": "longterm",
+    "frequency": "Annual",
+    "implementation": "3 months",
+    "recipe": {
+      "goal": "Align employee interests with company success",
+      "preparation": ["Design equity structure", "Get legal/tax guidance", "Set vesting schedules", "Create education program"],
+      "algorithm": ["Grant equity fairly", "Educate on equity value", "Communicate company performance", "Celebrate milestones", "Provide liquidity events"],
+      "mistakes": ["Complex, confusing programs", "Unfair distribution", "Poor communication", "No exit strategy"],
+      "result": "Ownership mindset, retention, wealth creation",
+      "measurement": ["Retention of equity holders", "Employee understanding", "Wealth created"],
+      "references": [
+        {
+          "title": "[EN] Research on Employee Ownership: Findings and Outcomes",
+          "url": "https://www.nceo.org/research/research-findings-on-employee-ownership",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Attracting and Retaining Talent Through Employee Ownership",
+          "url": "https://easychair.org/publications/paper/CNDz/open",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Harnessing the Power of Employee Stock Ownership Plans",
+          "url": "https://fmicorp.com/insights/thought-leadership/harnessing-the-power-of-employee-stock-ownership-plans",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "leadership_development": {
+    "name": "Leadership Development",
+    "description": "Programs to prepare employees for leadership roles",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "3 months",
+    "recipe": {
+      "goal": "Build sustainable leadership pipeline",
+      "preparation": ["Assess leadership needs", "Design development curriculum", "Identify high-potential employees", "Secure executive sponsors"],
+      "algorithm": ["Provide formal training", "Offer stretch assignments", "Facilitate mentoring", "Give leadership opportunities", "Track progress"],
+      "mistakes": ["Elite-only programs", "No practical application", "Lack of support", "Poor succession planning"],
+      "result": "Leadership bench strength, reduced hiring needs, continuity",
+      "measurement": ["Internal promotion rate", "Leadership effectiveness", "Succession readiness"],
+      "references": [
+        {
+          "title": "[EN] Leadership Development Best Practices",
+          "url": "https://www.ccl.org/articles/leading-effectively-articles/top-6-leadership-development-best-practices/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The State of Leadership Development",
+          "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-state-of-organizations-2023",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "organizational_development": {
+    "name": "Organizational Development",
+    "description": "Comprehensive initiatives to improve organizational effectiveness",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "6-12 months",
+    "recipe": {
+      "goal": "Systematically improve organizational effectiveness",
+      "preparation": ["Assess current state", "Define desired future", "Engage stakeholders", "Plan change roadmap"],
+      "algorithm": ["Implement structural changes", "Develop capabilities", "Evolve culture", "Measure progress", "Adjust approach"],
+      "mistakes": ["Top-down only", "No clear vision", "Change fatigue", "Ignoring culture"],
+      "result": "Enhanced effectiveness, adaptability, competitive advantage",
+      "measurement": ["Organizational health scores", "Performance metrics", "Change adoption"],
+      "references": [
+        {
+          "title": "[EN] Organizational Development: A Comprehensive Guide",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/understanding-organizational-development",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Science of Organizational Change",
+          "url": "https://sloanreview.mit.edu/article/leading-organizational-transformation/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "talent_management_systems": {
+    "name": "Talent Management Systems",
+    "description": "Integrated systems for recruiting, developing and retaining talent",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "6 months",
+    "recipe": {
+      "goal": "Create integrated approach to talent lifecycle",
+      "preparation": ["Map talent lifecycle", "Select/build systems", "Define processes", "Train stakeholders"],
+      "algorithm": ["Attract right talent", "Develop capabilities", "Engage and retain", "Plan succession", "Use data for decisions"],
+      "mistakes": ["Fragmented systems", "Process over people", "Poor data quality", "No integration"],
+      "result": "Talent advantage, better decisions, efficiency",
+      "measurement": ["Quality of hire", "Development effectiveness", "Retention rates"],
+      "references": [
+        {
+          "title": "[EN] Strategic Talent Management: Building a Competitive Advantage",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/developing-talent-management-strategy",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Impact of Strategic HRM on Employee Turnover and Retention",
+          "url": "https://www.researchgate.net/publication/392076392_Investigating_the_Impact_of_Strategic_Human_Resource_Management_on_Employee_Turnover_and_Retention",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "leadership_culture_transformation": {
+    "name": "Leadership Culture Transformation",
+    "description": "Long-term change of leadership behaviors and culture",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "12 months",
+    "recipe": {
+      "goal": "Transform leadership approach and organizational culture",
+      "preparation": ["Assess current leadership culture", "Define target culture", "Secure executive commitment", "Plan transformation journey"],
+      "algorithm": ["Model new behaviors from top", "Develop leaders", "Align systems", "Reinforce through recognition", "Sustain momentum"],
+      "mistakes": ["Inconsistent leadership behavior", "No consequences", "Too fast expectations", "Ignoring resisters"],
+      "result": "Cultural transformation, leadership effectiveness, performance improvement",
+      "measurement": ["Leadership effectiveness scores", "Cultural assessment", "Business results"],
+      "references": [
+        {
+          "title": "[EN] Leading Culture Transformation",
+          "url": "https://hbr.org/2016/07/the-leader-as-chief-culture-officer",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Culture Change: Lessons from the Field",
+          "url": "https://sloanreview.mit.edu/article/transforming-organizational-culture/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "organizational_learning": {
+    "name": "Organizational Learning",
+    "description": "Building systems and culture for continuous learning and knowledge sharing",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "6 months",
+    "recipe": {
+      "goal": "Create learning organization",
+      "preparation": ["Assess learning maturity", "Build learning infrastructure", "Develop content library", "Create sharing culture"],
+      "algorithm": ["Enable continuous learning", "Capture and share knowledge", "Learn from failures", "Experiment and iterate", "Measure learning impact"],
+      "mistakes": ["Training-only focus", "Knowledge hoarding", "No time to learn", "Punishing mistakes"],
+      "result": "Adaptability, innovation, competitive advantage",
+      "measurement": ["Learning culture strength", "Knowledge sharing metrics", "Innovation rate"],
+      "references": [
+        {
+          "title": "[EN] Building a Learning Organization",
+          "url": "https://hbr.org/2008/03/is-yours-a-learning-organization",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Knowledge Sharing and Organizational Learning",
+          "url": "https://www.researchgate.net/publication/281034997_Knowledge_Sharing_Practices_and_the_Learning_Organization_A_Study",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "succession_planning": {
+    "name": "Succession Planning",
+    "description": "Identifying and preparing future leaders for key roles",
+    "effect": "longterm",
+    "frequency": "Annual",
+    "implementation": "6 months",
+    "recipe": {
+      "goal": "Ensure leadership continuity for critical roles",
+      "preparation": ["Identify critical positions", "Define success profiles", "Assess talent readiness", "Create development plans"],
+      "algorithm": ["Review succession plans regularly", "Develop successors actively", "Provide stretch assignments", "Test readiness", "Adjust plans as needed"],
+      "mistakes": ["Only CEO succession", "No development of successors", "Static plans", "Secret process"],
+      "result": "Leadership continuity, reduced risk, talent retention",
+      "measurement": ["Succession coverage", "Emergency readiness", "Internal fill rate"],
+      "references": [
+        {
+          "title": "[EN] Succession Planning Best Practices for 2026",
+          "url": "https://www.qooper.io/blog/succession-planning-best-practices",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] 11 Succession Planning Best Practices to Follow",
+          "url": "https://www.aihr.com/blog/succession-planning-best-practices/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Modernize Succession Planning for Better Results",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/modernize-succession-planning",
+          "type": "methodology"
+        }
+      ]
+    }
+  },
+  "long_term_health_and_safety": {
+    "name": "Long-Term Health and Safety",
+    "description": "Sustained programs to ensure workplace health and safety",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "3 months",
+    "recipe": {
+      "goal": "Create sustainable culture of health and safety",
+      "preparation": ["Assess health and safety risks", "Develop policies and procedures", "Train all employees", "Establish reporting systems"],
+      "algorithm": ["Implement safety protocols", "Monitor and audit compliance", "Investigate incidents", "Continuously improve", "Celebrate safety milestones"],
+      "mistakes": ["Compliance-only mindset", "Blaming culture", "Inadequate resources", "Leadership not modeling"],
+      "result": "Reduced incidents, healthier workforce, regulatory compliance",
+      "measurement": ["Incident rates", "Safety culture scores", "Compliance metrics"],
+      "references": [
+        {
+          "title": "[EN] Creating a Culture of Safety in the Workplace",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-workplace-safety-health",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Business Case for Workplace Health and Safety",
+          "url": "https://www.osha.gov/businesscase",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "achievement_portfolio": {
+    "name": "Achievement Portfolio",
+    "description": "Systematic documentation and celebration of individual and team accomplishments",
+    "effect": "longterm",
+    "frequency": "Quarterly",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Document and celebrate cumulative achievements",
+      "preparation": ["Create portfolio system", "Define achievement categories", "Set documentation standards", "Plan celebration formats"],
+      "algorithm": ["Regularly document achievements", "Curate portfolios", "Share success stories", "Celebrate milestones", "Use in development discussions"],
+      "mistakes": ["Administrative burden", "Only individual focus", "Inconsistent documentation", "No celebration"],
+      "result": "Recognition culture, visible progress, motivation",
+      "measurement": ["Portfolio completion rate", "Achievement visibility", "Employee pride scores"],
+      "references": [
+        {
+          "title": "[EN] The Power of Documenting Employee Achievements",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-employee-recognition-programs",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Recognition and Employee Engagement",
+          "url": "https://www.gallup.com/workplace/236441/employee-recognition-low-cost-high-impact.aspx",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "mentoring_and_coaching": {
+    "name": "Mentoring and Coaching",
+    "description": "Comprehensive long-term mentoring and coaching ecosystem for development",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "3-6 months",
+    "recipe": {
+      "goal": "Build comprehensive development ecosystem",
+      "preparation": ["Design mentoring/coaching framework", "Train mentors and coaches", "Create matching process", "Allocate resources"],
+      "algorithm": ["Match based on development needs", "Provide ongoing support", "Track progress", "Scale gradually", "Measure impact"],
+      "mistakes": ["Poorly matched pairs", "No training for mentors", "Inconsistent quality", "Lack of structure"],
+      "result": "Accelerated development, knowledge transfer, culture of growth",
+      "measurement": ["Program participation", "Development outcomes", "Satisfaction scores"],
+      "references": [
+        {
+          "title": "[EN] Career Benefits Associated With Mentoring",
+          "url": "https://www.researchgate.net/publication/8881166_Career_Benefits_Associated_With_Mentoring_for_Proteges_A_Meta-Analysis",
+          "type": "research"
+        },
+        {
+          "title": "[EN] The Effectiveness of Mentoring Programs",
+          "url": "https://members.bestbusinesscoach.ca/wp-content/uploads/2022/11/The-effectiveness-of-mentoring-programs-in-corporate-settings-A-meta-analytical-review-of-the-literature.pdf",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "company_ambassadorship": {
+    "name": "Company Ambassadorship",
+    "description": "Developing employees as authentic representatives and advocates for the organization",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "3 months",
+    "recipe": {
+      "goal": "Develop employees as brand ambassadors",
+      "preparation": ["Define ambassador expectations", "Create enablement resources", "Train on authentic advocacy", "Provide platforms"],
+      "algorithm": ["Empower authentic sharing", "Recognize ambassadors", "Provide content support", "Amplify employee voices", "Measure impact"],
+      "mistakes": ["Scripted, inauthentic messaging", "Forced participation", "Only positive stories", "No recognition"],
+      "result": "Enhanced employer brand, authentic advocacy, recruitment advantage",
+      "measurement": ["Ambassador activity", "Reach and engagement", "Recruitment impact"],
+      "references": [
+        {
+          "title": "[EN] Employee Advocacy: Turning Employees into Brand Ambassadors",
+          "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/employee-advocacy-social-media",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Power of Employee Advocacy",
+          "url": "https://hbr.org/2015/12/employees-who-stay-in-touch-become-your-best-ambassadors",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "internal_blog_articles": {
+    "name": "Internal Blog/Articles",
+    "description": "Platform for employees to share knowledge, insights, and experiences through writing",
+    "effect": "longterm",
+    "frequency": "Weekly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Enable knowledge sharing through written content",
+      "preparation": ["Set up blogging platform", "Create content guidelines", "Identify initial authors", "Plan promotion strategy"],
+      "algorithm": ["Encourage diverse topics", "Provide editorial support", "Promote articles internally", "Recognize authors", "Build content library"],
+      "mistakes": ["Only leadership voices", "Heavy editing killing authenticity", "Poor discoverability", "No engagement"],
+      "result": "Knowledge sharing, thought leadership, stronger connections",
+      "measurement": ["Articles published", "Readership metrics", "Knowledge application"],
+      "references": [
+        {
+          "title": "[EN] Internal Communications Best Practices",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-internal-communications",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Knowledge Sharing Through Internal Content",
+          "url": "https://bloomfire.com/blog/knowledge-sharing-sessions/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "strategic_project_participation": {
+    "name": "Strategic Project Participation",
+    "description": "Involving employees in high-impact strategic projects and decision-making processes",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Engage employees in strategic initiatives",
+      "preparation": ["Identify strategic projects", "Define participation criteria", "Create involvement framework", "Prepare leaders"],
+      "algorithm": ["Invite diverse participation", "Provide context and clarity", "Value all contributions", "Implement ideas", "Recognize involvement"],
+      "mistakes": ["Token involvement", "No decision authority", "Ignoring input", "Elite-only participation"],
+      "result": "Better decisions, engagement, strategic alignment",
+      "measurement": ["Participation breadth", "Idea implementation rate", "Strategic alignment scores"],
+      "references": [
+        {
+          "title": "[EN] Employee Participation in Strategic Planning",
+          "url": "https://hbr.org/2017/01/why-strategy-execution-unravels-and-what-to-do-about-it",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Engaging Employees in Strategy Development",
+          "url": "https://sloanreview.mit.edu/article/employee-involvement-in-strategic-planning/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "alumni_network": {
+    "name": "Alumni Network",
+    "description": "Maintaining connections with former employees",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Maintain relationships with former employees",
+      "preparation": ["Create alumni platform", "Define engagement strategy", "Establish governance", "Plan events"],
+      "algorithm": ["Stay connected post-departure", "Facilitate alumni connections", "Share company updates", "Create value for alumni", "Enable boomerang returns"],
+      "mistakes": ["Only contacting when recruiting", "No value for alumni", "Inconsistent engagement", "Poor offboarding"],
+      "result": "Extended network, boomerang hires, brand ambassadors",
+      "measurement": ["Alumni engagement rate", "Boomerang hire rate", "Referrals from alumni"],
+      "references": [
+        {
+          "title": "[EN] The Value of Corporate Alumni Networks",
+          "url": "https://hbr.org/2012/11/creating-a-corporate-alumni-network",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Boomerang Employees: The Benefits of Rehiring Former Staff",
+          "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/boomerang-employees-pros-cons",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "long_term_incentives": {
+    "name": "Long-Term Incentive Plans",
+    "description": "Multi-year retention and performance rewards",
+    "effect": "longterm",
+    "frequency": "Annual",
+    "implementation": "3 months",
+    "recipe": {
+      "goal": "Retain key talent through long-term rewards",
+      "preparation": ["Design incentive structure", "Set performance metrics", "Determine vesting schedule", "Communicate clearly"],
+      "algorithm": ["Grant incentives strategically", "Track performance", "Communicate value regularly", "Pay out fairly", "Refresh grants"],
+      "mistakes": ["Too complex", "Unclear value", "Unrealistic targets", "Poor timing"],
+      "result": "Improved retention, long-term focus, aligned interests",
+      "measurement": ["Retention of grant recipients", "Performance achievement", "Program ROI"],
+      "references": [
+        {
+          "title": "[EN] Long-Term Incentive Plans: Design and Implementation",
+          "url": "https://www.shrm.org/topics-tools/tools/toolkits/designing-managing-incentive-compensation-programs",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Effectiveness of Long-Term Incentives",
+          "url": "https://www.nceo.org/research/research-findings-on-employee-ownership",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "workspace_design": {
+    "name": "Workspace Design and Personalization",
+    "description": "Creating inspiring and personalized work environments",
+    "effect": "longterm",
+    "frequency": "Annual",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Create environment that supports work and wellbeing",
+      "preparation": ["Survey workspace needs", "Design for diverse work styles", "Plan phased implementation", "Set personalization guidelines"],
+      "algorithm": ["Create flexible spaces", "Enable personalization", "Incorporate feedback", "Evolve over time", "Measure impact"],
+      "mistakes": ["One-size-fits-all design", "No personalization allowed", "Ignoring remote workers", "Trendy over functional"],
+      "result": "Enhanced productivity, wellbeing, employer brand",
+      "measurement": ["Workspace satisfaction", "Utilization metrics", "Productivity indicators"],
+      "references": [
+        {
+          "title": "[EN] The Impact of Workspace Design on Employee Performance",
+          "url": "https://hbr.org/2019/10/4-ways-to-design-your-office-for-maximum-collaboration",
+          "type": "research"
+        },
+        {
+          "title": "[EN] Workplace Design and Employee Well-being",
+          "url": "https://sloanreview.mit.edu/article/the-impact-of-the-open-workspace-on-human-collaboration/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "strategic_planning": {
+    "name": "Strategic Planning Involvement",
+    "description": "Including employees in organizational strategy discussions",
+    "effect": "longterm",
+    "frequency": "Quarterly",
+    "implementation": "1 month",
+    "recipe": {
+      "goal": "Engage employees in strategy development",
+      "preparation": ["Define participation approach", "Prepare strategic context", "Create engagement forums", "Train facilitators"],
+      "algorithm": ["Share strategic context", "Gather input broadly", "Facilitate discussions", "Incorporate feedback", "Communicate decisions"],
+      "mistakes": ["Theatre participation", "No real influence", "Poor communication", "Elite-only involvement"],
+      "result": "Better strategy, buy-in, strategic thinking",
+      "measurement": ["Participation breadth", "Strategy understanding", "Alignment scores"],
+      "references": [
+        {
+          "title": "[EN] Employee Involvement in Strategic Planning",
+          "url": "https://hbr.org/2017/01/why-strategy-execution-unravels-and-what-to-do-about-it",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] The Benefits of Inclusive Strategy Development",
+          "url": "https://sloanreview.mit.edu/article/making-strategy-everyone-elses-job/",
+          "type": "research"
+        }
+      ]
+    }
+  },
+  "continuous_feedback": {
+    "name": "Continuous Feedback Culture",
+    "description": "Regular, constructive feedback mechanisms",
+    "effect": "longterm",
+    "frequency": "Ongoing",
+    "implementation": "2 months",
+    "recipe": {
+      "goal": "Create culture of continuous development through feedback",
+      "preparation": ["Train on giving/receiving feedback", "Create feedback norms", "Provide tools and frameworks", "Model from leadership"],
+      "algorithm": ["Give frequent, specific feedback", "Create psychological safety", "Focus on growth", "Follow up on feedback", "Recognize improvement"],
+      "mistakes": ["Annual-only feedback", "Criticism-only", "No follow-through", "Unsafe environment"],
+      "result": "Faster development, performance improvement, trust",
+      "measurement": ["Feedback frequency", "Quality scores", "Performance improvement"],
+      "references": [
+        {
+          "title": "[EN] The Future of Performance Management: Shifting from Annual Reviews to Continuous Feedback",
+          "url": "https://www.researchgate.net/publication/383846204_THE_FUTURE_OF_PERFORMANCE_MANAGEMENT_SHIFTING_FROM_ANNUAL_REVIEWS_TO_CONTINUOUS_FEEDBACK",
+          "type": "research"
+        },
+        {
+          "title": "[EN] From Annual Reviews to Continuous Feedback",
+          "url": "https://blog.pop.work/popwork-management-thoughts-and-trends/from-annual-reviews-to-continuous-feedback-a-much-needed-change/",
+          "type": "methodology"
+        },
+        {
+          "title": "[EN] Annual Reviews vs. Continuous Performance Management",
+          "url": "https://teamflect.com/blog/performance-management/annual-reviews-vs-continuous-performance-management",
+          "type": "limitation"
+        }
+      ]
+    }
+  }
+}

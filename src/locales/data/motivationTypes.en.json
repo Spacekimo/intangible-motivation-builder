@@ -1,0 +1,263 @@
+{
+  "autonomy": {
+    "name": "Autonomy",
+    "description": "Need for independence and freedom of choice",
+    "detailedDescription": "People with high need for autonomy value freedom of choice and independence in decision-making. They prefer to work without micromanagement and want to influence how their work is done.",
+    "keywords": ["independence", "self-direction", "freedom"],
+    "behaviorSigns": [
+      "Often suggests alternative ways to solve tasks",
+      "Dislikes detailed instructions and step-by-step plans",
+      "Prefers to work independently",
+      "May resist overly strict control"
+    ],
+    "examplePhrases": [
+      "Can I do this my way?",
+      "Let me figure out how to do it better myself",
+      "I don't need detailed instructions"
+    ],
+    "motivators": [
+      "Freedom in choosing work methods",
+      "Flexible schedule",
+      "Ability to make decisions",
+      "Management trust"
+    ],
+    "demotivators": [
+      "Micromanagement",
+      "Rigid frameworks without explanations",
+      "Lack of choice in work approaches"
+    ],
+    "theoreticalSource": "Self-Determination Theory (SDT)"
+  },
+  "competence": {
+    "name": "Competence",
+    "description": "Striving for mastery and skill development",
+    "detailedDescription": "People with high need for competence strive for continuous development and mastery. They want to feel like experts in their field and enjoy overcoming complex challenges.",
+    "keywords": ["mastery", "expertise", "growth"],
+    "behaviorSigns": [
+      "Actively studies new technologies and methods",
+      "Asks many questions about how to improve results",
+      "Takes on complex tasks",
+      "Shares knowledge with colleagues"
+    ],
+    "examplePhrases": [
+      "How can we do this better?",
+      "I want to understand this in detail",
+      "Are there courses on this topic?"
+    ],
+    "motivators": [
+      "Learning and development",
+      "Complex interesting tasks",
+      "Opportunity to become an expert",
+      "Feedback on results"
+    ],
+    "demotivators": [
+      "Routine simple tasks",
+      "Lack of growth opportunities",
+      "Ignoring expert opinion"
+    ],
+    "theoreticalSource": "Self-Determination Theory (SDT)"
+  },
+  "belonging": {
+    "name": "Belonging",
+    "description": "Desire to be part of a team and have meaningful connections",
+    "detailedDescription": "People with high need for belonging value teamwork and quality relationships with colleagues. It's important for them to feel part of the group and receive social support.",
+    "keywords": ["teamwork", "connection", "community"],
+    "behaviorSigns": [
+      "Actively participates in team events",
+      "Offers help to colleagues",
+      "Shows interest in personal lives of employees",
+      "Strives for consensus in decisions"
+    ],
+    "examplePhrases": [
+      "Let's discuss this with the whole team",
+      "How is everyone else doing?",
+      "Maybe we should help our colleague?"
+    ],
+    "motivators": [
+      "Teamwork",
+      "Corporate events",
+      "Mutual support",
+      "Open communication"
+    ],
+    "demotivators": [
+      "Isolation from the team",
+      "Conflicts between colleagues",
+      "Lack of teamwork"
+    ],
+    "theoreticalSource": "Self-Determination Theory (SDT) - Relatedness"
+  },
+  "intrinsic_motivation": {
+    "name": "Intrinsic Motivation",
+    "description": "Working for meaning and enjoyment of the process",
+    "detailedDescription": "People with strong intrinsic motivation work for meaning and personal satisfaction. It's important for them to see the value of their activities and alignment with personal beliefs.",
+    "keywords": ["purpose", "passion", "meaning"],
+    "behaviorSigns": [
+      "Often asks about the meaning and purpose of projects",
+      "Works enthusiastically on meaningful tasks",
+      "May lose motivation with routine work",
+      "Values creative aspects of activities"
+    ],
+    "examplePhrases": [
+      "Why are we doing this?",
+      "How will this help people?",
+      "This makes sense"
+    ],
+    "motivators": [
+      "Understanding purpose and meaning of work",
+      "Alignment with personal values",
+      "Creative tasks",
+      "Ability to influence results"
+    ],
+    "demotivators": [
+      "Meaningless tasks",
+      "Contradiction with personal values",
+      "Lack of creative component"
+    ],
+    "theoreticalSource": "Flow Theory & Self-Determination Theory"
+  },
+  "achievement": {
+    "name": "Achievement",
+    "description": "Motivation by goals and results",
+    "detailedDescription": "People motivated by achievements work energetically towards specific goals and results. Measurable indicators of success and recognition of their achievements are important to them.",
+    "keywords": ["goals", "results", "success"],
+    "behaviorSigns": [
+      "Sets clear goals and deadlines",
+      "Tracks progress and metrics",
+      "Strives to exceed previous results",
+      "Focuses on end results"
+    ],
+    "examplePhrases": [
+      "What's our goal for this quarter?",
+      "We're ahead of plan!",
+      "We need to set KPIs for this project"
+    ],
+    "motivators": [
+      "Clear measurable goals",
+      "Regular progress reporting",
+      "Competitive element",
+      "Celebrating achievements"
+    ],
+    "demotivators": [
+      "Vague goals",
+      "Lack of success metrics",
+      "Constant priority changes"
+    ],
+    "theoreticalSource": "Achievement Goal Theory"
+  },
+  "recognition": {
+    "name": "Recognition",
+    "description": "Need for status and social approval",
+    "detailedDescription": "People with need for recognition work for approval from others and increasing their status. It's important for them that their contribution is noticed and appreciated.",
+    "keywords": ["status", "praise", "visibility"],
+    "behaviorSigns": [
+      "Seeks confirmation of correctness of their actions",
+      "Gets upset if work goes unnoticed",
+      "Strives for public speaking",
+      "Values formal awards and titles"
+    ],
+    "examplePhrases": [
+      "Do you think I did well?",
+      "It's important that everyone sees our result",
+      "I'd like to get feedback from management"
+    ],
+    "motivators": [
+      "Public gratitude",
+      "Awards and certificates",
+      "Promotion",
+      "Mention in corporate news"
+    ],
+    "demotivators": [
+      "Ignoring achievements",
+      "Lack of feedback",
+      "Anonymous work"
+    ],
+    "theoreticalSource": "Social Cognitive Theory"
+  },
+  "reward": {
+    "name": "Reward",
+    "description": "Motivation by rewards and incentives",
+    "detailedDescription": "People motivated by rewards actively work for material and intrinsic incentives. They value fair compensation for their efforts.",
+    "keywords": ["incentives", "bonuses", "compensation"],
+    "behaviorSigns": [
+      "Interested in bonus system",
+      "Increases activity before bonus periods",
+      "Compares their compensation with colleagues",
+      "Motivated by contests with prizes"
+    ],
+    "examplePhrases": [
+      "What bonuses are provided for this project?",
+      "When will there be a salary review?",
+      "What can you get a bonus for?"
+    ],
+    "motivators": [
+      "Fair monetary compensation",
+      "Performance bonuses",
+      "Additional benefits",
+      "Prizes in corporate contests"
+    ],
+    "demotivators": [
+      "Unfair compensation",
+      "Lack of bonus system",
+      "Unclear bonus criteria"
+    ],
+    "theoreticalSource": "Expectancy Theory"
+  },
+  "avoidance": {
+    "name": "Avoidance",
+    "description": "Working to avoid negative consequences",
+    "detailedDescription": "People with avoidance motivation work mainly to prevent unpleasant consequences. They are driven by fear of failure, criticism, or job loss.",
+    "keywords": ["fear", "prevention", "security"],
+    "behaviorSigns": [
+      "Often double-checks requirements",
+      "Avoids risky decisions",
+      "Strives to meet minimum requirements",
+      "Worries about possible mistakes"
+    ],
+    "examplePhrases": [
+      "What happens if I don't make it on time?",
+      "I don't want to make mistakes",
+      "The main thing is not to let the team down"
+    ],
+    "motivators": [
+      "Clear requirements and instructions",
+      "Support during difficulties",
+      "Risk reduction",
+      "Process stability"
+    ],
+    "demotivators": [
+      "Uncertainty in requirements",
+      "High risks",
+      "Criticism without support"
+    ],
+    "theoreticalSource": "Regulatory Focus Theory"
+  },
+  "social_pressure": {
+    "name": "Social Pressure",
+    "description": "Motivation by conforming to others' expectations",
+    "detailedDescription": "People motivated by social pressure work to meet the expectations of others. It's important for them to maintain their reputation and not disappoint others.",
+    "keywords": ["expectations", "conformity", "reputation"],
+    "behaviorSigns": [
+      "Often interested in colleagues' opinions",
+      "Adapts to group norms",
+      "Worries about what others will think",
+      "Tries not to stand out negatively"
+    ],
+    "examplePhrases": [
+      "What will colleagues think about this?",
+      "Everyone does it this way",
+      "Don't want to disappoint expectations"
+    ],
+    "motivators": [
+      "Clear expectations from the team",
+      "Colleague approval",
+      "Compliance with corporate culture",
+      "Avoiding conflicts"
+    ],
+    "demotivators": [
+      "Contradictory expectations",
+      "Isolation from the group",
+      "Criticism from colleagues"
+    ],
+    "theoreticalSource": "Social Identity Theory"
+  }
+}

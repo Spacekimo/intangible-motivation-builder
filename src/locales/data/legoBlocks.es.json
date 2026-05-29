@@ -1,0 +1,1765 @@
+{
+  "effects": {
+    "immediate": "Inmediato",
+    "delayed": "Diferido",
+    "longterm": "Largo plazo"
+  },
+  "viewRecipe": "Ver receta de implementación",
+  "adaptation": {
+    "name": "Período de adaptación",
+    "description": "Una semana para que el equipo absorba y se adapte a las nuevas prácticas antes de introducir el siguiente cambio",
+    "effect": "immediate",
+    "frequency": "Según sea necesario",
+    "implementation": "Después de cambios importantes",
+    "recipe": {
+      "goal": "Permitir tiempo para la consolidación y prevenir la fatiga del cambio",
+      "preparation": [
+        "Comunicar la importancia de los períodos de adaptación",
+        "Crear espacio para la reflexión y retroalimentación",
+        "Monitorear cómo se está adoptando el cambio anterior",
+        "Abordar cualquier preocupación o confusión"
+      ],
+      "algorithm": [
+        "Semana 1: Verificaciones ligeras para ver cómo está funcionando el cambio anterior",
+        "Alentar a los miembros del equipo a compartir experiencias y aprendizajes",
+        "Abordar cualquier desafío de implementación",
+        "Documentar lecciones aprendidas y mejores prácticas",
+        "Preparar mentalmente al equipo para la siguiente fase"
+      ],
+      "mistakes": [
+        "Apresurarse al siguiente cambio demasiado rápido",
+        "No permitir tiempo para la formación de hábitos",
+        "Ignorar señales de fatiga del cambio",
+        "No celebrar el progreso realizado"
+      ],
+      "result": "Mayores tasas de adopción, reducción del agotamiento, implementación de cambios sostenibles",
+      "measurement": [
+        "Retroalimentación del equipo sobre el ritmo de cambio",
+        "Tasa de adopción de iniciativas anteriores",
+        "Niveles de estrés y energía",
+        "Disposición para el próximo cambio"
+      ]
+    }
+  },
+  "public_thanks": {
+    "name": "Agradecimiento público",
+    "description": "Reconocimiento regular de logros y creación de una cultura de reconocimiento mutuo",
+    "effect": "immediate",
+    "frequency": "Semanalmente",
+    "implementation": "Inmediatamente",
+    "recipe": {
+      "goal": "Crear una cultura de reconocimiento regular de logros",
+      "preparation": [
+        "Determinar canales: chat del equipo, reuniones, boletines por correo",
+        "Crear plantilla de agradecimiento con hechos específicos",
+        "Capacitar a gerentes en principios de retroalimentación de calidad",
+        "Configurar recordatorios regulares"
+      ],
+      "algorithm": [
+        "Diario: notar logros específicos, agradecer personalmente",
+        "2-3 veces por semana: agradecimiento público en chat con hechos",
+        "Semanal: agradecimientos finales en reuniones",
+        "Mensual: premio 'Empleado del Mes' en canales corporativos"
+      ],
+      "mistakes": [
+        "Frases generales sin ejemplos específicos",
+        "Irregularidad, agradecimientos solo por grandes éxitos",
+        "Enfoque en las mismas personas",
+        "Enfoque formal sin sinceridad"
+      ],
+      "result": "Impulso instantáneo del ánimo, mayor motivación del equipo, cultura de reconocimiento mutuo",
+      "measurement": [
+        "Frecuencia de agradecimientos espontáneos entre colegas",
+        "Índice de lealtad del clima del equipo (encuestas)",
+        "Disposición para compartir éxitos"
+      ]
+    }
+  },
+  "one_on_one_meetings": {
+    "name": "Reuniones uno a uno",
+    "description": "Reuniones individuales regulares para discutir desarrollo y problemas",
+    "effect": "immediate",
+    "frequency": "Cada 2 semanas",
+    "implementation": "Inmediatamente",
+    "recipe": {
+      "goal": "Crear relaciones de confianza y asegurar el desarrollo individual",
+      "preparation": [
+        "Reservar tiempo regular en calendario",
+        "Preparar estructura de reunión",
+        "Crear espacio cómodo para conversación"
+      ],
+      "algorithm": [
+        "Discutir proyectos actuales y resultados",
+        "Identificar problemas y obstáculos",
+        "Planificar desarrollo y carrera",
+        "Obtener retroalimentación del empleado"
+      ],
+      "mistakes": [
+        "Convertir en informe de trabajo",
+        "Cancelar reuniones sin reprogramar",
+        "Falta de acuerdos concretos"
+      ],
+      "result": "Mayor compromiso, detección temprana de problemas, desarrollo acelerado",
+      "measurement": [
+        "Regularidad de reuniones",
+        "Número de acuerdos implementados",
+        "Nivel de satisfacción del empleado"
+      ]
+    }
+  },
+  "microlearning": {
+    "name": "Microaprendizaje",
+    "description": "Módulos educativos cortos de 5-10 minutos para desarrollo continuo",
+    "effect": "immediate",
+    "frequency": "Diariamente",
+    "implementation": "1 semana",
+    "recipe": {
+      "goal": "Desarrollo continuo a través de módulos educativos cortos",
+      "preparation": [
+        "Determinar habilidades clave para desarrollo",
+        "Crear módulos de aprendizaje de 5-10 minutos",
+        "Elegir plataforma conveniente (mensajero corporativo, sistema de aprendizaje)",
+        "Preparar sistema de seguimiento de progreso"
+      ],
+      "algorithm": [
+        "Diario: enviar un micromódulo",
+        "Semanal: tarea práctica para refuerzo",
+        "Mensual: prueba para absorción de material",
+        "Trimestral: actualización de contenido basado en retroalimentación"
+      ],
+      "mistakes": [
+        "Sobrecarga de información",
+        "Falta de conexión con la práctica",
+        "Ignorar diferentes estilos de aprendizaje",
+        "Falta de sistema de motivación de participación"
+      ],
+      "result": "Desarrollo constante sin interrupción del trabajo, alto compromiso de aprendizaje",
+      "measurement": [
+        "Porcentaje de finalización de módulos",
+        "Aplicación de conocimiento en el trabajo",
+        "Resultados de pruebas"
+      ]
+    }
+  },
+  "team_building": {
+    "name": "Construcción de equipo y actividades",
+    "description": "Actividades para fortalecer conexiones interpersonales y espíritu de equipo",
+    "effect": "immediate",
+    "frequency": "Mensualmente",
+    "implementation": "1 semana",
+    "recipe": {
+      "goal": "Fortalecer conexiones interpersonales y espíritu de equipo",
+      "preparation": [
+        "Encuestar preferencias del equipo (actividades, tiempo, presupuesto)",
+        "Planificar formatos diversos (deportes, creatividad, voluntariado)",
+        "Considerar características culturales y limitaciones",
+        "Preparar facilitadores y materiales"
+      ],
+      "algorithm": [
+        "Mensual: actividades cortas (juegos, cuestionarios, pausas de café)",
+        "Trimestral: eventos completos (salidas, talleres)",
+        "Anual: eventos mayores del equipo con participación familiar",
+        "Después de actividades: análisis y recopilación de retroalimentación"
+      ],
+      "mistakes": [
+        "Participación forzada y actividades uniformes",
+        "Ignorar introvertidos y diferencias culturales",
+        "Falta de conexión con procesos de trabajo",
+        "Exceder presupuesto de tiempo cómodo"
+      ],
+      "result": "Comunicación mejorada, mayor confianza, mayor lealtad del equipo",
+      "measurement": [
+        "Nivel de participación en eventos",
+        "Índice de lealtad de atmósfera del equipo",
+        "Frecuencia de comunicación informal de trabajo"
+      ]
+    }
+  },
+  "gamification": {
+    "name": "Gamificación",
+    "description": "Implementación de elementos de juego en procesos de trabajo para aumentar la motivación",
+    "effect": "immediate",
+    "frequency": "Constantemente",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Aumentar motivación a través de mecánicas de juego y competencia saludable",
+      "preparation": [
+        "Elegir plataforma de gamificación o crear sistema interno",
+        "Determinar mecánicas de juego (puntos, insignias, clasificaciones, misiones)",
+        "Vincular elementos de juego a indicadores de rendimiento reales",
+        "Preparar sistema de recompensas"
+      ],
+      "algorithm": [
+        "Lanzamiento suave: piloto con grupo pequeño por 2 semanas",
+        "Lanzamiento completo: introducir a todo el equipo, explicar reglas",
+        "Semanal: actualizar clasificaciones, emitir insignias",
+        "Mensual: ceremonia de reconocimiento, ajustar mecánicas"
+      ],
+      "mistakes": [
+        "Complicar excesivamente el sistema",
+        "Enfoque solo en competencia individual sin elementos de equipo",
+        "Recompensas no conectadas a motivación intrínseca",
+        "Ignorar jugadores que no les gusta la competencia"
+      ],
+      "result": "Mayor compromiso, competencia saludable, visibilidad clara del progreso",
+      "measurement": [
+        "Nivel de participación en eventos de juego",
+        "Logro de indicadores clave",
+        "Satisfacción del empleado con gamificación"
+      ]
+    }
+  },
+  "challenges_competitions": {
+    "name": "Desafíos y competiciones",
+    "description": "Tareas competitivas cortas para motivación a través del logro de objetivos",
+    "effect": "immediate",
+    "frequency": "Mensualmente",
+    "implementation": "1 semana",
+    "recipe": {
+      "goal": "Crear un ambiente de competencia saludable que impulse la motivación a través del logro de objetivos concretos y medibles",
+      "preparation": [
+        "Identificar tipos de motivación del equipo (individual vs colectiva)",
+        "Determinar indicadores clave para los desafíos",
+        "Desarrollar un sistema de seguimiento transparente",
+        "Definir recompensas atractivas pero alcanzables",
+        "Establecer reglas claras del juego"
+      ],
+      "algorithm": [
+        "Anunciar el desafío y sus reglas a todo el equipo",
+        "Configurar sistemas de seguimiento de progreso en tiempo real",
+        "Proporcionar actualizaciones regulares sobre el progreso",
+        "Celebrar hitos intermedios",
+        "Sumar los resultados y premiar a los ganadores",
+        "Recopilar retroalimentación y aprender para el próximo desafío"
+      ],
+      "mistakes": [
+        "Establecer metas inalcanzables o poco claras",
+        "Falta de transparencia en el sistema de puntuación",
+        "Recompensas no motivadoras",
+        "Crear una atmósfera de competencia tóxica"
+      ],
+      "result": "Mayor motivación del equipo, indicadores mejorados, atmósfera de logro",
+      "measurement": [
+        "Nivel de participación en desafíos",
+        "Cambio en indicadores clave",
+        "Satisfacción del empleado con competiciones"
+      ]
+    }
+  },
+  "flexible_work_formats": {
+    "name": "Formatos de trabajo flexibles",
+    "description": "Proporcionar autonomía en la elección de dónde, cuándo y cómo trabajar",
+    "effect": "immediate",
+    "frequency": "Constantemente",
+    "implementation": "1 semana",
+    "recipe": {
+      "goal": "Aumentar la autonomía y confianza de los empleados proporcionando flexibilidad en formatos de trabajo",
+      "preparation": [
+        "Analizar las especificidades del trabajo y determinar qué puede ser flexible",
+        "Desarrollar políticas de trabajo flexible claras",
+        "Preparar la infraestructura técnica (VPN, herramientas de comunicación)",
+        "Formar gerentes sobre gestión de equipos remotos",
+        "Definir indicadores de productividad"
+      ],
+      "algorithm": [
+        "Introducir gradualmente formatos flexibles (comenzar con días remotos)",
+        "Proporcionar herramientas y soporte necesarios",
+        "Establecer reglas de disponibilidad y comunicación",
+        "Monitorear regularmente resultados y satisfacción",
+        "Ajustar el enfoque según retroalimentación",
+        "Expandir la flexibilidad a medida que el equipo madura"
+      ],
+      "mistakes": [
+        "Falta de confianza en los empleados",
+        "Infraestructura técnica insuficiente",
+        "Ausencia de reglas claras de comunicación",
+        "Control excesivo en lugar de gestión por resultados"
+      ],
+      "result": "Mayor satisfacción del empleado, mejor equilibrio trabajo-vida, productividad mantenida o aumentada",
+      "measurement": [
+        "Satisfacción del empleado con horarios flexibles",
+        "Indicadores de productividad",
+        "Rotación de empleados"
+      ]
+    }
+  },
+  "hackathons_innovation_days": {
+    "name": "Hackathons y días de innovación",
+    "description": "Sesiones creativas intensivas para estimular la innovación",
+    "effect": "immediate",
+    "frequency": "Trimestralmente",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Estimular el pensamiento innovador y proporcionar un espacio para implementar ideas audaces en un tiempo limitado",
+      "preparation": [
+        "Definir el tema y objetivos del hackathon",
+        "Formar equipos diversos (funciones cruzadas)",
+        "Preparar recursos necesarios (espacio, herramientas, comida)",
+        "Invitar mentores y expertos",
+        "Establecer criterios de evaluación de proyectos"
+      ],
+      "algorithm": [
+        "Lanzar el evento con presentación del desafío",
+        "Proporcionar tiempo para brainstorming e investigación",
+        "Organizar consultas con mentores",
+        "Dar espacio para desarrollo de prototipos",
+        "Llevar a cabo presentaciones de proyectos",
+        "Premiar las mejores ideas y planear su implementación"
+      ],
+      "mistakes": [
+        "Tema demasiado amplio o vago",
+        "Recursos y apoyo insuficientes",
+        "Falta de plan para implementar ideas exitosas",
+        "Criterios de evaluación poco claros"
+      ],
+      "result": "Nuevas ideas e innovaciones, mayor motivación del equipo, mejora de habilidades de colaboración",
+      "measurement": [
+        "Número de proyectos creados",
+        "Cantidad de ideas implementadas después del hackathon",
+        "Satisfacción de participantes"
+      ]
+    }
+  },
+  "early_warning_system": {
+    "name": "Sistema de alerta temprana",
+    "description": "Creación de un sistema transparente de monitoreo de riesgos y alerta temprana sobre problemas potenciales",
+    "effect": "immediate",
+    "frequency": "Semanalmente",
+    "implementation": "1-2 semanas",
+    "recipe": {
+      "goal": "Crear un sistema de monitoreo transparente de riesgos que permita identificar y resolver problemas antes de que se vuelvan críticos",
+      "preparation": [
+        "Identificar indicadores clave de riesgos para el equipo",
+        "Desarrollar sistema de recolección de datos (encuestas, métricas)",
+        "Establecer rangos normales y señales de alerta",
+        "Formar gerentes en interpretación de señales",
+        "Crear protocolos de respuesta a señales"
+      ],
+      "algorithm": [
+        "Implementar recolección regular de datos",
+        "Analizar indicadores y buscar tendencias",
+        "Detectar señales de alerta tempranas",
+        "Activar protocolos de respuesta cuando sea necesario",
+        "Comunicar transparentemente los resultados al equipo",
+        "Ajustar sistema según experiencia"
+      ],
+      "mistakes": [
+        "Demasiados o muy pocos indicadores",
+        "Falta de transparencia en resultados",
+        "Ausencia de plan de acción para señales detectadas",
+        "Reacciones excesivas a fluctuaciones normales"
+      ],
+      "result": "Identificación temprana de problemas, reducción de rotación de empleados, mejora de clima en el equipo",
+      "measurement": [
+        "Número de problemas identificados y resueltos temprano",
+        "Tiempo de respuesta a señales",
+        "Satisfacción del empleado con sistema"
+      ]
+    }
+  },
+  "structured_crisis_support": {
+    "name": "Apoyo estructurado en crisis",
+    "description": "Sistema de apoyo claro en períodos de incertidumbre a través de sistema de compañeros y comunicación transparente",
+    "effect": "immediate",
+    "frequency": "Según sea necesario",
+    "implementation": "1-2 semanas",
+    "recipe": {
+      "goal": "Proporcionar apoyo a los empleados durante períodos de incertidumbre y crisis",
+      "preparation": [
+        "Crear sistema de compañeros (pares de apoyo mutuo)",
+        "Desarrollar protocolos de comunicación de crisis",
+        "Capacitar a gerentes en reconocimiento de señales de crisis",
+        "Preparar recursos de apoyo (psicólogos, programas EAP)"
+      ],
+      "algorithm": [
+        "Monitorear regularmente el estado del equipo mediante encuestas y reuniones",
+        "Al detectar crisis: activar sistema de compañeros",
+        "Asegurar comunicación transparente sobre la situación",
+        "Proporcionar acceso a recursos de apoyo",
+        "Realizar debriefing después de la crisis"
+      ],
+      "mistakes": [
+        "Ignorar señales tempranas de estrés",
+        "Comunicación insuficientemente transparente",
+        "Falta de especialistas capacitados en apoyo",
+        "Estigmatización de solicitudes de ayuda"
+      ],
+      "result": "Reducción del nivel de estrés, recuperación más rápida después de crisis, aumento de la confianza",
+      "measurement": [
+        "Nivel de estrés del equipo (encuestas)",
+        "Velocidad de recuperación de productividad",
+        "Frecuencia de uso de recursos de apoyo"
+      ]
+    }
+  },
+  "career_path_development": {
+    "name": "Desarrollo de trayectoria profesional",
+    "description": "Planes estructurados de crecimiento profesional y oportunidades de desarrollo",
+    "effect": "delayed",
+    "frequency": "Trimestralmente",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Crear trayectorias transparentes de crecimiento profesional para los empleados",
+      "preparation": [
+        "Desarrollar trayectorias profesionales para cada rol",
+        "Definir criterios y competencias para cada nivel",
+        "Crear sistema de evaluación del nivel actual de empleados",
+        "Preparar recursos para desarrollo de habilidades"
+      ],
+      "algorithm": [
+        "Realizar reuniones con empleados para discutir objetivos profesionales",
+        "Evaluar nivel actual e identificar brechas",
+        "Crear plan de desarrollo individual",
+        "Revisar progreso trimestralmente",
+        "Celebrar el logro de nuevos niveles"
+      ],
+      "mistakes": [
+        "Plazos irrealistas para ascensos",
+        "Enfoque solo en crecimiento vertical",
+        "Apoyo insuficiente en el desarrollo",
+        "Criterios de ascenso poco transparentes"
+      ],
+      "result": "Aumento en retención de empleados, claridad en perspectivas profesionales, desarrollo dirigido",
+      "measurement": [
+        "Porcentaje de empleados con planes profesionales",
+        "Nivel de retención de talentos clave",
+        "Movilidad interna (promociones)"
+      ]
+    }
+  },
+  "leadership_development_programs": {
+    "name": "Programas de desarrollo de liderazgo",
+    "description": "Formación y mentoría para futuros líderes",
+    "effect": "delayed",
+    "frequency": "Semestral",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Desarrollar competencias de liderazgo en líderes potenciales y actuales",
+      "preparation": [
+        "Identificar líderes potenciales",
+        "Desarrollar programa de formación (interno/externo)",
+        "Asignar mentores de alta dirección",
+        "Preparar proyectos prácticos para aplicar habilidades"
+      ],
+      "algorithm": [
+        "Realizar evaluación de competencias de liderazgo",
+        "Lanzar módulos de formación (comunicación, estrategia, gestión)",
+        "Organizar sesiones de mentoría",
+        "Dar oportunidad de liderar proyectos reales",
+        "Recopilar retroalimentación y ajustar programa"
+      ],
+      "mistakes": [
+        "Enfoque solo en teoría sin práctica",
+        "Falta de oportunidades para aplicar habilidades",
+        "Ignorar estilos individuales de liderazgo",
+        "Apoyo insuficiente de mentores"
+      ],
+      "result": "Preparación para roles de liderazgo, mejora en calidad de gestión, reducción de dependencia de contratación externa",
+      "measurement": [
+        "Porcentaje de graduados que recibieron promoción",
+        "Evaluación de competencias de liderazgo antes/después",
+        "Satisfacción de equipos con nuevos líderes"
+      ]
+    }
+  },
+  "wellness_programs": {
+    "name": "Programas de bienestar",
+    "description": "Iniciativas integrales de salud y bienestar de los empleados",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Apoyar la salud física y mental de los empleados",
+      "preparation": [
+        "Realizar encuesta de necesidades de bienestar",
+        "Elegir áreas (fitness, salud mental, nutrición)",
+        "Encontrar socios o crear programas internos",
+        "Desarrollar sistema de motivación de participación"
+      ],
+      "algorithm": [
+        "Lanzar iniciativas básicas de bienestar (gimnasio, meditación)",
+        "Organizar sesiones educativas sobre salud",
+        "Ofrecer tiempo flexible para actividades de bienestar",
+        "Recopilar feedback regularmente y expandir programa",
+        "Celebrar logros de bienestar"
+      ],
+      "mistakes": [
+        "Enfoque de talla única para todos",
+        "Enfoque solo en salud física",
+        "Tiempo insuficiente para participar",
+        "Falta de apoyo del liderazgo"
+      ],
+      "result": "Reducción de bajas por enfermedad, aumento de energía y productividad, mejora de moral",
+      "measurement": [
+        "Nivel de participación en programas",
+        "Cantidad de días de baja por enfermedad",
+        "Autoevaluación de salud de empleados"
+      ]
+    }
+  },
+  "mentoring_programs": {
+    "name": "Programas de mentoría",
+    "description": "Relaciones de mentoría estructuradas para el desarrollo profesional",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Acelerar el desarrollo profesional mediante transferencia de experiencia",
+      "preparation": [
+        "Definir criterios de selección de mentores y mentorados",
+        "Capacitar mentores en fundamentos de mentoría",
+        "Crear estructura de sesiones de mentoría",
+        "Preparar acuerdo de mentoría"
+      ],
+      "algorithm": [
+        "Realizar emparejamiento de mentores y mentorados según objetivos y competencias",
+        "Organizar reunión inicial para establecer objetivos",
+        "Realizar sesiones regulares (cada 2 semanas)",
+        "Verificar progreso mensualmente",
+        "Después de 6 meses: evaluar resultados y decidir sobre continuación"
+      ],
+      "mistakes": [
+        "Incompatibilidad de parejas mentor-mentorado",
+        "Falta de objetivos claros de mentoría",
+        "Irregularidad de reuniones",
+        "Enfoque en tareas en lugar de desarrollo"
+      ],
+      "result": "Desarrollo acelerado de empleados, transferencia de conocimientos, fortalecimiento de cultura corporativa",
+      "measurement": [
+        "Logro de objetivos de desarrollo del mentorado",
+        "Satisfacción de mentores y mentorados",
+        "Porcentaje de mentorados que recibieron promoción"
+      ]
+    }
+  },
+  "expert_board": {
+    "name": "Consejo de expertos",
+    "description": "Creación de consejo interno de expertos para compartir conocimientos y tomar decisiones",
+    "effect": "delayed",
+    "frequency": "Mensual",
+    "implementation": "1-2 meses",
+    "recipe": {
+      "goal": "Crear un sistema de uso de experiencia interna para resolver problemas y compartir conocimientos",
+      "preparation": [
+        "Identificar áreas clave de experiencia en la empresa",
+        "Formar un grupo de expertos en cada dirección",
+        "Crear un proceso de solicitud de opinión experta",
+        "Desarrollar sistema de motivación para expertos (reconocimiento, bonos, desarrollo)"
+      ],
+      "algorithm": [
+        "Anunciar el lanzamiento del consejo de expertos y proceso de envío de solicitudes",
+        "Organizar sesiones expertas regulares (semanalmente o bajo demanda)",
+        "Documentar decisiones y recomendaciones de expertos",
+        "Monitorear la implementación de recomendaciones expertas",
+        "Publicar casos exitosos de uso del consejo de expertos"
+      ],
+      "mistakes": [
+        "Sobrecarga de expertos con solicitudes sin priorización",
+        "Falta de reconocimiento de la contribución de expertos",
+        "Ignorar las recomendaciones del consejo de expertos",
+        "Proceso cerrado, falta de retroalimentación"
+      ],
+      "result": "Uso efectivo de experiencia interna, resolución rápida de problemas complejos, desarrollo de cultura de intercambio de conocimientos",
+      "measurement": [
+        "Número de solicitudes al consejo de expertos",
+        "Porcentaje de recomendaciones implementadas",
+        "Satisfacción de solicitantes y expertos"
+      ]
+    }
+  },
+  "peer_learning": {
+    "name": "Aprendizaje entre pares",
+    "description": "Sesiones estructuradas de aprendizaje e intercambio de conocimientos entre pares",
+    "effect": "delayed",
+    "frequency": "Semanal",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Crear una cultura de aprendizaje horizontal donde los empleados se enseñan mutuamente",
+      "preparation": [
+        "Realizar encuesta de habilidades: quién puede enseñar qué y qué quieren aprender",
+        "Crear una plataforma o base de conocimientos para registrar y buscar sesiones de formación",
+        "Desarrollar formatos de formación (clases magistrales, talleres, formación en parejas)",
+        "Establecer sistema de motivación para formadores (reconocimiento, puntos, bonos)"
+      ],
+      "algorithm": [
+        "Lanzar la plataforma y primeras sesiones de formación de entusiastas",
+        "Publicar regularmente el calendario de próximas sesiones",
+        "Recopilar retroalimentación después de cada sesión",
+        "Recompensar a participantes activos (tanto profesores como estudiantes)",
+        "Escalar formatos exitosos, mejorar los ineficaces"
+      ],
+      "mistakes": [
+        "Formación obligatoria sin considerar intereses",
+        "Falta de tiempo en el horario laboral para participar",
+        "Ignorar la calidad de la formación",
+        "Falta de reconocimiento de la contribución de los formadores"
+      ],
+      "result": "Rápida difusión de conocimientos y habilidades, fortalecimiento del espíritu de equipo, desarrollo de experiencia",
+      "measurement": [
+        "Número de sesiones de formación realizadas",
+        "Porcentaje de empleados que participan como estudiantes y profesores",
+        "Evaluación de utilidad de sesiones por participantes"
+      ]
+    }
+  },
+  "intervision": {
+    "name": "Intervisión",
+    "description": "Sesiones de consulta entre pares para la resolución de problemas profesionales y desarrollo",
+    "effect": "delayed",
+    "frequency": "Quincenal",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Crear un espacio seguro para discutir situaciones laborales complejas y ayuda mutua",
+      "preparation": [
+        "Capacitar moderadores en el método de intervisión (estructura de sesión, roles, reglas)",
+        "Formar grupos permanentes de 5-8 personas con contexto de trabajo similar",
+        "Establecer principios de confidencialidad y seguridad",
+        "Asignar tiempo regular para sesiones (mínimo cada 2 semanas)"
+      ],
+      "algorithm": [
+        "Comenzar sesión con selección de caso para discusión de uno de los participantes",
+        "Aclarar situación mediante preguntas del grupo",
+        "Realizar lluvia de ideas de posibles soluciones",
+        "Discutir aplicabilidad de ideas a la situación",
+        "Finalizar sesión con plan de acción concreto para autor del caso"
+      ],
+      "mistakes": [
+        "Convertir intervisión en quejas sin búsqueda de soluciones",
+        "Falta de moderador o estructura de sesión",
+        "Violación de confidencialidad de situaciones discutidas",
+        "Participación desigual (dominio de participantes individuales)"
+      ],
+      "result": "Resolución de situaciones laborales complejas, apoyo mutuo, desarrollo de habilidades de análisis y consultoría",
+      "measurement": [
+        "Regularidad de realización de sesiones",
+        "Satisfacción de participantes con el formato",
+        "Número de soluciones implementadas de las sesiones"
+      ]
+    }
+  },
+  "project_retrospectives": {
+    "name": "Retrospectivas de proyecto",
+    "description": "Sesiones de reflexión estructuradas para aprender de las experiencias del proyecto",
+    "effect": "delayed",
+    "frequency": "Después de cada proyecto",
+    "implementation": "1 semana",
+    "recipe": {
+      "goal": "Crear un sistema de aprendizaje de la experiencia mediante análisis de proyectos completados",
+      "preparation": [
+        "Definir criterios de proyectos que requieren retrospectiva",
+        "Desarrollar estructura de retrospectiva (qué funcionó, qué no funcionó, qué mejorar)",
+        "Designar moderadores de retrospectivas (facilitadores neutrales)",
+        "Crear sistema de documentación y difusión de lecciones"
+      ],
+      "algorithm": [
+        "Realizar retrospectiva dentro de una semana después de completar el proyecto",
+        "Reunir a todos los participantes clave del proyecto",
+        "Discutir éxitos, dificultades, momentos inesperados",
+        "Desarrollar recomendaciones concretas para proyectos futuros",
+        "Documentar y difundir lecciones entre todos los equipos"
+      ],
+      "mistakes": [
+        "Buscar culpables en lugar de analizar procesos",
+        "Realizar retrospectiva demasiado tarde (detalles olvidados)",
+        "Falta de atmósfera segura para discusión honesta",
+        "Documentar lecciones sin aplicación posterior"
+      ],
+      "result": "Mejora continua de procesos, prevención de repetición de errores, intercambio de mejores prácticas",
+      "measurement": [
+        "Porcentaje de proyectos con retrospectivas realizadas",
+        "Número de mejoras implementadas de retrospectivas",
+        "Reducción de problemas recurrentes en proyectos"
+      ]
+    }
+  },
+  "hobby_clubs": {
+    "name": "Clubes de pasatiempos",
+    "description": "Clubes basados en intereses para construir comunidad y desarrollar habilidades diversas",
+    "effect": "delayed",
+    "frequency": "Semanal",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Crear espacio para comunicación informal y desarrollo a través de hobbies comunes",
+      "preparation": [
+        "Realizar encuesta de intereses y hobbies de empleados",
+        "Asignar recursos para apoyar clubes (locales, presupuesto, tiempo)",
+        "Encontrar organizadores entusiastas para cada dirección",
+        "Crear reglas simples de registro y funcionamiento de clubes"
+      ],
+      "algorithm": [
+        "Anunciar lanzamiento de primeros clubes en direcciones populares",
+        "Organizar reuniones regulares de clubes (semanal o mensualmente)",
+        "Apoyar iniciativas de clubes mediante presupuesto y recursos",
+        "Organizar eventos generales y sesiones demo de logros de clubes",
+        "Fomentar creación de nuevos clubes según solicitudes"
+      ],
+      "mistakes": [
+        "Control y formalización de actividad naturalmente informal",
+        "Falta de apoyo de la dirección",
+        "Limitar tiempo solo a horas no laborales",
+        "Ignorar resultados y logros de clubes"
+      ],
+      "result": "Fortalecimiento de conexiones informales entre empleados, aumento de satisfacción laboral, desarrollo de cultura corporativa",
+      "measurement": [
+        "Número de clubes activos",
+        "Porcentaje de empleados que participan en clubes",
+        "Satisfacción de participantes con actividades de clubes"
+      ]
+    }
+  },
+  "safe_mistakes_program": {
+    "name": "Programa de errores seguros",
+    "description": "Creación de seguridad psicológica para aprender de los fracasos y la experimentación",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Crear un ambiente seguro para experimentar y aprender de los errores",
+      "description": "Un programa que fomenta una cultura donde los errores se ven como oportunidades de crecimiento, no como motivo de castigo.",
+      "steps": [
+        "Desarrollar una política de 'errores seguros' con criterios claros",
+        "Realizar sesiones de formación sobre cultura de aprendizaje",
+        "Implementar formato de 'análisis de fracasos' sin culpas",
+        "Crear sistema de documentación de lecciones aprendidas",
+        "Lanzar programa de reconocimiento de errores valiosos"
+      ],
+      "tips": [
+        "Comience con un equipo piloto",
+        "Los líderes deben compartir sus errores primero",
+        "Enfóquese en el aprendizaje, no en las culpas",
+        "Celebre las lecciones aprendidas"
+      ],
+      "keyMetrics": [
+        "Cantidad de lecciones documentadas",
+        "Nivel de seguridad psicológica del equipo",
+        "Número de iniciativas innovadoras",
+        "Velocidad de recuperación tras fracasos"
+      ]
+    }
+  },
+  "skill_exchange_marketplace": {
+    "name": "Mercado de intercambio de habilidades",
+    "description": "Plataforma interna para que los empleados enseñen y aprendan habilidades entre sí",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Crear un ecosistema de aprendizaje mutuo e intercambio de habilidades",
+      "description": "Plataforma interna donde los empleados pueden ofrecer sus habilidades para enseñar a colegas y encontrar mentores en temas de interés.",
+      "steps": [
+        "Realizar mapeo de habilidades de los empleados",
+        "Crear plataforma o usar herramientas existentes",
+        "Desarrollar sistema de contabilidad de tiempo de formación",
+        "Lanzar piloto con participantes activos",
+        "Implementar sistema de retroalimentación y calificaciones"
+      ],
+      "tips": [
+        "Reserve tiempo para intercambio en el horario laboral",
+        "Reconozca públicamente a los mentores",
+        "Comience con las habilidades más demandadas",
+        "Haga el proceso lo más simple posible"
+      ],
+      "keyMetrics": [
+        "Cantidad de intercambios activos",
+        "Evaluación de satisfacción de participantes",
+        "Diversidad de habilidades ofrecidas",
+        "Participación repetida de empleados"
+      ]
+    }
+  },
+  "skills_development": {
+    "name": "Programas de desarrollo de habilidades",
+    "description": "Programas formales de capacitación y certificación",
+    "effect": "delayed",
+    "frequency": "Trimestralmente",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Crear un camino estructurado de desarrollo profesional para cada empleado",
+      "description": "Plan individual que considera competencias actuales, objetivos profesionales y necesidades de la empresa.",
+      "steps": [
+        "Realizar evaluación de habilidades actuales del empleado",
+        "Discutir metas profesionales e intereses",
+        "Determinar habilidades clave a desarrollar",
+        "Elaborar plan con acciones y plazos concretos",
+        "Establecer puntos de control y métricas de progreso"
+      ],
+      "tips": [
+        "Desarrolle el plan conjuntamente con el empleado",
+        "Balance entre deseos del empleado y necesidades del negocio",
+        "Incluya formatos diversos de aprendizaje",
+        "Revise y ajuste el plan regularmente"
+      ],
+      "keyMetrics": [
+        "Porcentaje de cumplimiento del plan",
+        "Nuevas habilidades adquiridas",
+        "Aplicación de habilidades en el trabajo",
+        "Satisfacción del empleado con su desarrollo"
+      ]
+    }
+  },
+  "rotation_shadowing": {
+    "name": "Rotación laboral y observación",
+    "description": "Exposición de empleados a diferentes roles y departamentos",
+    "effect": "delayed",
+    "frequency": "Cada 6 meses",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Ampliar la comprensión del negocio y desarrollar habilidades interfuncionales",
+      "description": "Programa de rotación temporal u observación del trabajo de colegas de otros departamentos para obtener nueva experiencia y perspectivas.",
+      "steps": [
+        "Definir departamentos y roles para rotación",
+        "Establecer duración (desde días hasta meses)",
+        "Acordar objetivos y expectativas con todas las partes",
+        "Organizar traspaso de responsabilidades actuales",
+        "Realizar sesión de cierre tras completar la rotación"
+      ],
+      "tips": [
+        "Comience con períodos cortos de observación",
+        "Elija áreas relacionadas o de interés para el empleado",
+        "Asegure el apoyo del equipo receptor",
+        "Documente la experiencia e insights obtenidos"
+      ],
+      "keyMetrics": [
+        "Cantidad de rotaciones exitosas",
+        "Nuevas habilidades y conocimientos de participantes",
+        "Mejora en colaboración interdepartamental",
+        "Aplicación de experiencia en el trabajo"
+      ]
+    }
+  },
+  "autonomy_projects": {
+    "name": "Autonomía en proyectos",
+    "description": "Permitir a los empleados elegir sus proyectos y enfoques",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Dar a los empleados libertad para elegir y realizar proyectos significativos",
+      "description": "Programa que permite a los empleados iniciar y liderar proyectos de su interés que sean útiles para la empresa.",
+      "steps": [
+        "Establecer criterios y marcos para proyectos autónomos",
+        "Asignar tiempo y recursos (ej: 20% del tiempo)",
+        "Crear proceso de aprobación de ideas de proyecto",
+        "Proporcionar apoyo sin microgestión",
+        "Organizar presentación de resultados"
+      ],
+      "tips": [
+        "Fomente experimentación y toma de riesgos",
+        "Asegure acceso a recursos necesarios",
+        "Celebre los logros públicamente",
+        "Permita aprender de fracasos sin consecuencias negativas"
+      ],
+      "keyMetrics": [
+        "Cantidad de proyectos iniciados",
+        "Porcentaje de proyectos completados exitosamente",
+        "Valor de resultados para la empresa",
+        "Nivel de compromiso de participantes"
+      ]
+    }
+  },
+  "innovation_time": {
+    "name": "Tiempo de innovación",
+    "description": "Tiempo dedicado a proyectos personales y experimentación",
+    "effect": "delayed",
+    "frequency": "Semanalmente",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Proporcionar tiempo para creatividad y experimentación innovadora",
+      "description": "Tiempo dedicado (por ejemplo, 20% del tiempo laboral) para trabajar en proyectos personales, explorar nuevas tecnologías y experimentar fuera de las tareas actuales.",
+      "steps": [
+        "Determinar el porcentaje de tiempo para innovación (típicamente 10-20%)",
+        "Establecer reglas para el uso del tiempo",
+        "Crear proceso de propuesta y aprobación de ideas",
+        "Organizar sesiones regulares de demostración de resultados",
+        "Integrar proyectos exitosos en el trabajo principal"
+      ],
+      "tips": [
+        "Comience pequeño (ej: 4 horas al mes)",
+        "Fomente la documentación de experimentos",
+        "Celebre incluso intentos fallidos como aprendizaje",
+        "Cree espacio para intercambio de ideas"
+      ],
+      "keyMetrics": [
+        "Porcentaje de uso del tiempo asignado",
+        "Cantidad de proyectos innovadores",
+        "Número de ideas implementadas en el trabajo",
+        "Satisfacción con la oportunidad de experimentar"
+      ]
+    }
+  },
+  "knowledge_sharing": {
+    "name": "Sesiones de intercambio de conocimientos",
+    "description": "Sesiones regulares donde los empleados comparten experiencia",
+    "effect": "delayed",
+    "frequency": "Quincenal",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Crear una cultura de intercambio de conocimientos y aprendizaje colectivo",
+      "description": "Reuniones regulares donde los empleados comparten su experiencia, nuevos conocimientos, insights de proyectos o aprendizajes.",
+      "steps": [
+        "Elegir formato (presentaciones, talleres, discusiones)",
+        "Crear calendario y sistema de inscripción de oradores",
+        "Proporcionar soporte técnico para sesiones",
+        "Grabar y archivar materiales",
+        "Recoger feedback y adaptar formato"
+      ],
+      "tips": [
+        "Mantenga sesiones cortas (30-45 minutos)",
+        "Fomente diversidad de temas",
+        "Reconozca la contribución de presentadores",
+        "Haga sesiones interactivas"
+      ],
+      "keyMetrics": [
+        "Asistencia a sesiones",
+        "Cantidad de oradores únicos",
+        "Calificación de utilidad de participantes",
+        "Aplicación de conocimientos en el trabajo"
+      ]
+    }
+  },
+  "cross_functional_projects": {
+    "name": "Proyectos interfuncionales",
+    "description": "Proyectos colaborativos entre diferentes departamentos",
+    "effect": "delayed",
+    "frequency": "Trimestralmente",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Romper silos y mejorar la colaboración entre departamentos",
+      "description": "Proyectos donde participan representantes de diferentes áreas trabajando juntos hacia un objetivo común.",
+      "steps": [
+        "Identificar problemas u oportunidades que requieren enfoque interfuncional",
+        "Formar equipos de diferentes departamentos",
+        "Designar líder de proyecto y definir roles",
+        "Establecer objetivos, plazos y criterios de éxito",
+        "Realizar retrospectiva y compartir resultados"
+      ],
+      "tips": [
+        "Elija desafíos de negocio reales, no ejercicios educativos",
+        "Asegure apoyo de liderazgo de todos los departamentos",
+        "Cree espacio seguro para conflictos",
+        "Celebre logros de todo el equipo"
+      ],
+      "keyMetrics": [
+        "Cantidad de proyectos interfuncionales exitosos",
+        "Mejora en comprensión mutua entre departamentos",
+        "Resultados de negocio de los proyectos",
+        "Deseo de participar nuevamente"
+      ]
+    }
+  },
+  "employee_wellness": {
+    "name": "Programas de bienestar del empleado",
+    "description": "Iniciativas integrales de salud y bienestar",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Apoyar la salud física, mental y emocional de los empleados",
+      "description": "Programa integral que cubre diversos aspectos del bienestar: salud física, salud mental, balance trabajo-vida.",
+      "steps": [
+        "Realizar encuesta sobre necesidades de empleados",
+        "Seleccionar áreas (fitness, nutrición, estrés, sueño, etc.)",
+        "Encontrar socios o crear programas internos",
+        "Comunicar opciones disponibles",
+        "Evaluar regularmente uso y efectividad"
+      ],
+      "tips": [
+        "Ofrezca variedad de programas para diferentes necesidades",
+        "Haga la participación fácil y accesible",
+        "Proteja la confidencialidad de participantes",
+        "El apoyo del liderazgo es crítico"
+      ],
+      "keyMetrics": [
+        "Porcentaje de participación en programas",
+        "Nivel de estrés y agotamiento de empleados",
+        "Días de enfermedad y ausentismo",
+        "Satisfacción con programas de bienestar"
+      ]
+    }
+  },
+  "performance_bonus": {
+    "name": "Bonos por rendimiento",
+    "description": "Recompensas financieras vinculadas al rendimiento individual y del equipo",
+    "effect": "delayed",
+    "frequency": "Trimestralmente",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Vincular la recompensa con el logro de objetivos y resultados específicos",
+      "description": "Sistema de recompensa financiera basado en métricas medibles de rendimiento individual o de equipo.",
+      "steps": [
+        "Definir indicadores clave de rendimiento (KPI)",
+        "Establecer valores objetivo y criterios de bonos",
+        "Desarrollar fórmula de cálculo transparente",
+        "Comunicar el sistema a todos los participantes",
+        "Monitorear progreso regularmente y pagar bonos"
+      ],
+      "tips": [
+        "Haga criterios comprensibles y alcanzables",
+        "Balance métricas individuales y de equipo",
+        "Asegure justicia y transparencia",
+        "Revise regularmente relevancia de métricas"
+      ],
+      "keyMetrics": [
+        "Porcentaje de empleados que recibieron bonos",
+        "Monto promedio de bono",
+        "Logro de KPIs objetivo",
+        "Percepción de justicia del sistema"
+      ]
+    }
+  },
+  "clear_expectations": {
+    "name": "Expectativas y límites claros",
+    "description": "Directrices transparentes y estándares de rendimiento",
+    "effect": "delayed",
+    "frequency": "Continuo",
+    "implementation": "2 semanas",
+    "recipe": {
+      "goal": "Establecer expectativas y límites claros para aumentar la productividad",
+      "preparation": [
+        "Analizar roles y responsabilidades actuales",
+        "Recopilar feedback sobre aspectos poco claros del trabajo",
+        "Desarrollar plantillas de descripciones de puestos",
+        "Preparar ejemplos de criterios claros de rendimiento"
+      ],
+      "algorithm": [
+        "Crear descripciones detalladas para cada rol",
+        "Definir KPIs medibles y criterios de éxito",
+        "Realizar reuniones individuales para discutir expectativas",
+        "Documentar límites y compromisos acordados",
+        "Revisar y actualizar expectativas regularmente"
+      ],
+      "mistakes": [
+        "Expectativas demasiado rígidas e inflexibles",
+        "Falta de diálogo al establecer límites",
+        "Cambiar expectativas sin comunicación",
+        "Ignorar el contexto y características individuales"
+      ],
+      "result": "Reducción de incertidumbre, mayor autonomía y responsabilidad, mejor rendimiento",
+      "measurement": [
+        "Nivel de claridad de expectativas (encuestas)",
+        "Reducción de conflictos por malentendidos",
+        "Logro de KPIs establecidos"
+      ]
+    }
+  },
+  "company_values": {
+    "name": "Valores y misión de la empresa",
+    "description": "Conectar el trabajo individual con el propósito organizacional",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Crear una conexión profunda entre los objetivos personales y la misión de la empresa",
+      "preparation": [
+        "Realizar auditoría de valores existentes y su percepción",
+        "Involucrar al equipo en formular/revisar valores",
+        "Desarrollar ejemplos concretos de manifestación de valores",
+        "Crear estrategia de comunicación"
+      ],
+      "algorithm": [
+        "Presentar valores a través de historias de empleados",
+        "Integrar valores en procesos de contratación y evaluación",
+        "Reconocer comportamientos que reflejan valores",
+        "Conectar proyectos con la misión en reuniones",
+        "Demostrar valores regularmente a través de acciones de líderes"
+      ],
+      "mistakes": [
+        "Valores declarativos sin ejemplos",
+        "Discrepancia entre palabras y acciones de liderazgo",
+        "Imponer valores desde arriba sin involucrar",
+        "Falta de conexión de valores con trabajo diario"
+      ],
+      "result": "Mayor compromiso, lealtad organizacional, sentido de propósito en el trabajo",
+      "measurement": [
+        "Nivel de comprensión y aceptación de valores",
+        "Porcentaje de decisiones alineadas con valores",
+        "Índice de compromiso (eNPS)"
+      ]
+    }
+  },
+  "social_impact": {
+    "name": "Iniciativas de impacto social",
+    "description": "Servicio comunitario y responsabilidad social patrocinados por la empresa",
+    "effect": "longterm",
+    "frequency": "Trimestralmente",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Dar a los empleados la oportunidad de hacer una contribución positiva a la sociedad",
+      "preparation": [
+        "Realizar encuesta de intereses y valores de empleados",
+        "Seleccionar áreas de impacto social",
+        "Encontrar organizaciones o proyectos asociados",
+        "Desarrollar política de voluntariado (tiempo pagado)"
+      ],
+      "algorithm": [
+        "Anunciar programas y oportunidades disponibles",
+        "Organizar eventos de voluntariado en equipo",
+        "Apoyar iniciativas de voluntariado individual",
+        "Compartir historias de impacto",
+        "Medir y celebrar contribución conjunta"
+      ],
+      "mistakes": [
+        "Participación obligatoria sin considerar intereses",
+        "Elegir proyectos sin involucrar a empleados",
+        "Falta de tiempo para voluntariado en horas laborales",
+        "PR no auténtico en lugar de impacto real"
+      ],
+      "result": "Sentido de propósito, orgullo por la empresa, mejor reputación de marca empleadora",
+      "measurement": [
+        "Porcentaje de participación en programas sociales",
+        "Horas de voluntariado",
+        "Impacto en la comunidad",
+        "Conexión con orgullo de la empresa"
+      ]
+    }
+  },
+  "ownership_equity": {
+    "name": "Programas de propiedad y capital",
+    "description": "Opciones sobre acciones y acuerdos de participación en beneficios",
+    "effect": "longterm",
+    "frequency": "Anualmente",
+    "implementation": "3 meses",
+    "recipe": {
+      "goal": "Crear interés a largo plazo en el éxito de la empresa",
+      "preparation": [
+        "Consultar con abogados sobre estructura del programa",
+        "Determinar criterios de participación y tamaño de la participación",
+        "Desarrollar estrategia de comunicación clara",
+        "Preparar materiales educativos sobre el programa"
+      ],
+      "algorithm": [
+        "Presentar programa con condiciones transparentes",
+        "Realizar sesiones de capacitación sobre propiedad de acciones",
+        "Implementar sistema transparente de distribución",
+        "Informar regularmente sobre valor y perspectivas",
+        "Crear mecanismos de realización de acciones/opciones"
+      ],
+      "mistakes": [
+        "Condiciones complejas e incomprensibles del programa",
+        "Comunicación insuficiente del valor",
+        "Distribución desigual sin explicaciones",
+        "Falta de liquidez de opciones"
+      ],
+      "result": "Lealtad a largo plazo, mentalidad de propietario, reducción de rotación",
+      "measurement": [
+        "Nivel de participación en el programa",
+        "Período promedio de propiedad de acciones",
+        "Nivel de retención de empleados",
+        "Comprensión del programa (encuestas)"
+      ]
+    }
+  },
+  "leadership_development": {
+    "name": "Desarrollo de liderazgo",
+    "description": "Programas para preparar empleados para roles de liderazgo",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "3 meses",
+    "recipe": {
+      "goal": "Desarrollar líderes fuertes desde dentro de la organización",
+      "preparation": [
+        "Definir competencias de liderazgo para la organización",
+        "Identificar líderes potenciales",
+        "Desarrollar programa de desarrollo (formación, mentoría, proyectos)",
+        "Seleccionar expertos externos e internos"
+      ],
+      "algorithm": [
+        "Lanzar programa de evaluación de potencial de liderazgo",
+        "Crear planes de desarrollo individuales",
+        "Organizar módulos de formación y talleres",
+        "Proporcionar oportunidades de liderazgo en proyectos",
+        "Asegurar mentoría de líderes actuales",
+        "Evaluar progreso regularmente"
+      ],
+      "mistakes": [
+        "Enfoque solo en formación formal",
+        "Falta de oportunidades prácticas",
+        "Ignorar diferentes estilos de liderazgo",
+        "Apoyo insuficiente después del programa"
+      ],
+      "result": "Pipeline fuerte de líderes, mejor sucesión, crecimiento interno",
+      "measurement": [
+        "Porcentaje de roles de liderazgo cubiertos internamente",
+        "Evaluación de efectividad de graduados del programa",
+        "Nivel de preparación para liderazgo",
+        "Retención de líderes potenciales"
+      ]
+    }
+  },
+  "organizational_development": {
+    "name": "Desarrollo organizacional",
+    "description": "Iniciativas integrales para mejorar la efectividad organizacional",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "6-12 meses",
+    "recipe": {
+      "goal": "Aumentar la efectividad organizacional a través del desarrollo sistemático de procesos y cultura",
+      "preparation": [
+        "Realizar diagnóstico organizacional",
+        "Identificar áreas clave para mejora",
+        "Formar equipo de cambio",
+        "Desarrollar hoja de ruta de desarrollo"
+      ],
+      "algorithm": [
+        "Lanzar iniciativas piloto en áreas prioritarias",
+        "Capacitar líderes en metodología de cambio",
+        "Implementar sistemas de medición de progreso",
+        "Analizar resultados regularmente y ajustar enfoque",
+        "Escalar prácticas exitosas"
+      ],
+      "mistakes": [
+        "Demasiadas iniciativas simultáneamente",
+        "Insuficiente involucramiento de líderes",
+        "Ignorar cultura existente",
+        "Falta de perspectiva a largo plazo"
+      ],
+      "result": "Mayor adaptabilidad organizacional, mejores resultados de negocio, desarrollo de cultura",
+      "measurement": [
+        "Índices de salud organizacional",
+        "Velocidad de implementación de cambios",
+        "Compromiso de empleados",
+        "Indicadores operativos de efectividad"
+      ]
+    }
+  },
+  "talent_management_systems": {
+    "name": "Sistemas de gestión del talento",
+    "description": "Sistemas integrados para reclutar, desarrollar y retener talento",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "6 meses",
+    "recipe": {
+      "goal": "Crear ecosistema integral para gestionar el ciclo de vida del talento",
+      "preparation": [
+        "Definir modelo de competencias de la organización",
+        "Seleccionar o desarrollar plataforma de gestión de talento",
+        "Integrar procesos de RRHH",
+        "Capacitar equipo de RRHH y gerentes"
+      ],
+      "algorithm": [
+        "Implementar sistema de evaluación y desarrollo",
+        "Configurar procesos de planificación de carrera",
+        "Integrar reclutamiento y adaptación",
+        "Lanzar sistema de gestión de desempeño",
+        "Crear dashboards y analítica de talento"
+      ],
+      "mistakes": [
+        "Sistema complejo sin considerar experiencia de usuario",
+        "Enfoque en tecnología en detrimento de las personas",
+        "Capacitación insuficiente de usuarios",
+        "Falta de integración entre módulos"
+      ],
+      "result": "Atracción y desarrollo efectivo de talento, reducción de rotación, crecimiento de movilidad interna",
+      "measurement": [
+        "Tiempo de cierre de vacantes",
+        "Porcentaje de nombramientos internos",
+        "Indicador de retención de empleados clave",
+        "Nivel de preparación de sucesores"
+      ]
+    }
+  },
+  "leadership_culture_transformation": {
+    "name": "Transformación de la cultura de liderazgo",
+    "description": "Cambio a largo plazo de los comportamientos de liderazgo y la cultura",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "12 meses",
+    "recipe": {
+      "goal": "Cambiar modelos de comportamiento de liderazgo y crear nueva cultura de liderazgo",
+      "preparation": [
+        "Evaluar cultura actual de liderazgo",
+        "Definir modelo objetivo de liderazgo",
+        "Realizar diagnóstico de competencias de liderazgo",
+        "Crear coalición de agentes de cambio"
+      ],
+      "algorithm": [
+        "Lanzar programas de desarrollo para todos los niveles de liderazgo",
+        "Implementar nuevas prácticas de retroalimentación",
+        "Cambiar sistema de evaluación y recompensa de líderes",
+        "Crear símbolos visibles de nueva cultura",
+        "Asegurar coaching y mentoría regular"
+      ],
+      "mistakes": [
+        "Esperar resultados rápidos",
+        "Discrepancia entre palabras y acciones de alta gerencia",
+        "Ignorar nivel medio de gestión",
+        "Falta de sistema para consolidar cambios"
+      ],
+      "result": "Nueva cultura de liderazgo, mayor compromiso, mejores resultados de negocio",
+      "measurement": [
+        "Evaluación de efectividad de liderazgo 360°",
+        "Índice de compromiso de equipos",
+        "Velocidad de toma de decisiones",
+        "Nivel de confianza en líderes"
+      ]
+    }
+  },
+  "organizational_learning": {
+    "name": "Aprendizaje organizacional",
+    "description": "Construcción de sistemas y cultura para el aprendizaje continuo y el intercambio de conocimientos",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "6 meses",
+    "recipe": {
+      "goal": "Crear organización autodirigida con cultura de desarrollo constante",
+      "preparation": [
+        "Realizar auditoría de prácticas de aprendizaje existentes",
+        "Identificar áreas críticas de conocimiento",
+        "Crear infraestructura para intercambio de conocimientos",
+        "Formar equipo de líderes de aprendizaje"
+      ],
+      "algorithm": [
+        "Implementar plataforma de gestión de conocimientos",
+        "Lanzar comunidades de práctica",
+        "Crear procesos de extracción de lecciones de proyectos",
+        "Fomentar experimentos e intercambio de experiencias",
+        "Integrar aprendizaje en procesos de trabajo"
+      ],
+      "mistakes": [
+        "Enfoque solo en aprendizaje formal",
+        "Falta de tiempo para reflexión e intercambio",
+        "Castigar errores en lugar de extraer lecciones",
+        "Conocimientos concentrados en personas individuales"
+      ],
+      "result": "Rápida adaptación a cambios, innovación, crecimiento de competencias",
+      "measurement": [
+        "Velocidad de difusión de mejores prácticas",
+        "Cantidad de mejoras implementadas",
+        "Índice de capacidad de aprendizaje organizacional",
+        "Nivel de conocimientos interfuncionales"
+      ]
+    }
+  },
+  "succession_planning": {
+    "name": "Planificación de sucesión",
+    "description": "Identificación y preparación de futuros líderes para roles clave",
+    "effect": "longterm",
+    "frequency": "Anual",
+    "implementation": "6 meses",
+    "recipe": {
+      "goal": "Asegurar continuidad de liderazgo y preparación de sucesores para roles críticos",
+      "preparation": [
+        "Identificar roles críticos en la organización",
+        "Evaluar riesgos de vacantes",
+        "Definir perfiles de competencias para posiciones clave",
+        "Crear sistema de evaluación de potencial"
+      ],
+      "algorithm": [
+        "Realizar calibración de talento y potencial",
+        "Crear planes de desarrollo para sucesores",
+        "Asegurar rotación y asignaciones de desarrollo",
+        "Organizar mentoría de líderes actuales",
+        "Revisar planes de sucesión regularmente"
+      ],
+      "mistakes": [
+        "Secreto en el proceso de planificación",
+        "Enfoque solo en alta gerencia",
+        "Desarrollo insuficiente de sucesores",
+        "Falta de candidatos alternativos"
+      ],
+      "result": "Preparación de sucesores, reducción de riesgos, estimular retención de talento",
+      "measurement": [
+        "Porcentaje de roles con sucesores preparados",
+        "Tiempo de cierre de vacantes críticas",
+        "Éxito de nombramientos internos",
+        "Nivel de preparación de sucesores"
+      ]
+    }
+  },
+  "long_term_health_and_safety": {
+    "name": "Salud y seguridad a largo plazo",
+    "description": "Programas sostenidos para garantizar la salud y seguridad en el lugar de trabajo",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "3 meses",
+    "recipe": {
+      "goal": "Crear cultura de salud y seguridad como prioridad organizacional",
+      "preparation": [
+        "Realizar auditoría de riesgos de salud y seguridad",
+        "Estudiar mejores prácticas en la industria",
+        "Definir indicadores clave de salud",
+        "Crear equipo de salud y seguridad"
+      ],
+      "algorithm": [
+        "Implementar sistema de gestión de riesgos",
+        "Lanzar programas de prevención y salud",
+        "Capacitar a todos los empleados en fundamentos de seguridad",
+        "Crear sistema de respuesta a incidentes",
+        "Realizar inspecciones y mejoras regularmente"
+      ],
+      "mistakes": [
+        "Enfoque formal sin involucramiento real",
+        "Reacción solo a incidentes",
+        "Inversiones insuficientes en prevención",
+        "Ignorar salud mental"
+      ],
+      "result": "Reducción de lesiones y enfermedades, aumento de productividad, mejor imagen",
+      "measurement": [
+        "Coeficiente de frecuencia de lesiones",
+        "Días de incapacidad temporal",
+        "Índice de cultura de seguridad",
+        "Nivel de estrés y agotamiento"
+      ]
+    }
+  },
+  "achievement_portfolio": {
+    "name": "Portafolio de logros",
+    "description": "Documentación sistemática y celebración de logros individuales y de equipo",
+    "effect": "longterm",
+    "frequency": "Trimestral",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Crear sistema de registro y reconocimiento de logros para motivación y desarrollo",
+      "preparation": [
+        "Definir formato de portafolio de logros",
+        "Crear plataforma o herramienta para documentación",
+        "Desarrollar criterios de logros significativos",
+        "Capacitar empleados en mantenimiento de portafolio"
+      ],
+      "algorithm": [
+        "Lanzar proceso de registro regular de logros",
+        "Integrar portafolio con procesos de desarrollo",
+        "Organizar sesiones trimestrales de celebración",
+        "Usar logros para decisiones de carrera",
+        "Compartir historias de éxito dentro de la empresa"
+      ],
+      "mistakes": [
+        "Proceso demasiado formal y burocrático",
+        "Enfoque solo en grandes logros",
+        "Falta de conexión con desarrollo y reconocimiento",
+        "Actualización irregular de portafolio"
+      ],
+      "result": "Aumento de motivación, conciencia de progreso, material para desarrollo de carrera",
+      "measurement": [
+        "Porcentaje de empleados con portafolios activos",
+        "Cantidad de logros documentados",
+        "Uso de portafolio en decisiones de carrera",
+        "Nivel de satisfacción con reconocimiento"
+      ]
+    }
+  },
+  "mentoring_and_coaching": {
+    "name": "Mentoría y coaching",
+    "description": "Ecosistema integral de mentoría y coaching a largo plazo para el desarrollo",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "3-6 meses",
+    "recipe": {
+      "goal": "Crear cultura sostenible de mentoría y coaching para desarrollo de talento",
+      "preparation": [
+        "Definir modelos de mentoría para la organización",
+        "Seleccionar y capacitar mentores y coaches",
+        "Crear plataforma para emparejamiento",
+        "Desarrollar guías y herramientas"
+      ],
+      "algorithm": [
+        "Lanzar programa de emparejamiento de mentores y mentorados",
+        "Asegurar capacitación y supervisión de mentores",
+        "Crear estructura de sesiones regulares",
+        "Recopilar retroalimentación y mejorar proceso",
+        "Reconocer y recompensar mentores efectivos"
+      ],
+      "mistakes": [
+        "Asignación forzada sin considerar compatibilidad",
+        "Falta de tiempo y prioridad para sesiones",
+        "Preparación insuficiente de mentores",
+        "Sin objetivos y resultados claros"
+      ],
+      "result": "Aceleración del desarrollo, transferencia de conocimientos, fortalecimiento de cultura",
+      "measurement": [
+        "Cantidad de pares mentor-mentorado activos",
+        "Evaluación de efectividad de mentoría",
+        "Progreso en desarrollo de mentorados",
+        "Retención de participantes del programa"
+      ]
+    }
+  },
+  "company_ambassadorship": {
+    "name": "Embajadores de la empresa",
+    "description": "Desarrollo de empleados como representantes auténticos y defensores de la organización",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "3 meses",
+    "recipe": {
+      "goal": "Convertir empleados en defensores auténticos de la marca de la empresa",
+      "preparation": [
+        "Definir propuesta de valor de la empresa",
+        "Identificar embajadores potenciales",
+        "Crear programa de capacitación y apoyo",
+        "Desarrollar guía de comunicación"
+      ],
+      "algorithm": [
+        "Capacitar embajadores en historia y valores de empresa",
+        "Proporcionar herramientas y contenido para compartir",
+        "Fomentar historias y experiencias auténticas",
+        "Crear canales para actividad de embajadores",
+        "Reconocer y recompensar actividad"
+      ],
+      "mistakes": [
+        "Participación forzada sin entusiasmo",
+        "Control sobre cada mensaje",
+        "Falta de apoyo y recursos",
+        "Ignorar aspectos negativos de la experiencia"
+      ],
+      "result": "Fortalecimiento de marca empleadora, atracción de talento, crecimiento de confianza en empresa",
+      "measurement": [
+        "Cantidad de embajadores activos",
+        "Alcance y compromiso de contenido",
+        "Calidad de candidatos por referencias",
+        "Índice Net Promoter Score de empleados"
+      ]
+    }
+  },
+  "internal_blog_articles": {
+    "name": "Blog interno/Artículos",
+    "description": "Plataforma para que los empleados compartan conocimientos, ideas y experiencias a través de la escritura",
+    "effect": "longterm",
+    "frequency": "Semanal",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Crear cultura de intercambio de conocimientos a través de materiales escritos",
+      "preparation": [
+        "Seleccionar plataforma para publicaciones",
+        "Definir temas y secciones",
+        "Capacitar empleados en fundamentos de escritura de artículos",
+        "Crear equipo editorial"
+      ],
+      "algorithm": [
+        "Lanzar programa de incentivos para autores",
+        "Publicar contenido regular",
+        "Promover mejores artículos a través de canales de empresa",
+        "Recopilar y analizar retroalimentación",
+        "Realizar concursos y semanas temáticas"
+      ],
+      "mistakes": [
+        "Contenido demasiado formal y seco",
+        "Falta de tiempo para escribir artículos",
+        "Sin promoción ni reconocimiento de autores",
+        "Censura y control excesivos"
+      ],
+      "result": "Intercambio de conocimientos, desarrollo de experiencia, fortalecimiento de cultura",
+      "measurement": [
+        "Cantidad de artículos publicados",
+        "Alcance y compromiso de lectores",
+        "Diversidad de autores y temas",
+        "Aplicación de conocimientos en práctica"
+      ]
+    }
+  },
+  "strategic_project_participation": {
+    "name": "Participación en proyectos estratégicos",
+    "description": "Involucramiento de empleados en proyectos estratégicos de alto impacto y procesos de toma de decisiones",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Involucrar amplio círculo de empleados en iniciativas estratégicas",
+      "preparation": [
+        "Identificar proyectos estratégicos para involucramiento",
+        "Crear criterios de selección de participantes",
+        "Desarrollar estructura de participación",
+        "Capacitar líderes de proyectos en facilitación"
+      ],
+      "algorithm": [
+        "Anunciar convocatoria abierta a equipos de proyecto",
+        "Formar grupos interfuncionales",
+        "Asegurar acceso a información y recursos",
+        "Proporcionar autoridad para tomar decisiones",
+        "Reconocer contribución de participantes a resultados"
+      ],
+      "mistakes": [
+        "Simulación de involucramiento sin influencia real",
+        "Participación consume tiempo sin liberación de trabajo actual",
+        "Insuficiente transparencia de procesos",
+        "Ignorar propuestas de empleados"
+      ],
+      "result": "Mejores decisiones, desarrollo de líderes, compromiso, comprensión de estrategia",
+      "measurement": [
+        "Cantidad de empleados en proyectos estratégicos",
+        "Calidad de decisiones tomadas",
+        "Nivel de compromiso de participantes",
+        "Porcentaje de propuestas implementadas"
+      ]
+    }
+  },
+  "alumni_network": {
+    "name": "Red de antiguos empleados",
+    "description": "Mantener conexiones con ex empleados",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Crear comunidad activa de ex empleados como embajadores y socios",
+      "preparation": [
+        "Crear base de datos de ex empleados",
+        "Definir valor y objetivos de la red",
+        "Seleccionar plataforma de comunicación",
+        "Desarrollar plan de contenido"
+      ],
+      "algorithm": [
+        "Lanzar plataforma de red de antiguos empleados",
+        "Organizar eventos regulares",
+        "Compartir noticias y oportunidades de empresa",
+        "Crear programa de retorno de boomerangs",
+        "Involucrar alumni en contratación y proyectos de negocio"
+      ],
+      "mistakes": [
+        "Comunicación unilateral de la empresa",
+        "Actividad irregular",
+        "Falta de valor real para participantes",
+        "Ignorar razones de salida de empleados"
+      ],
+      "result": "Fuente de candidatos y socios, fortalecimiento de marca, retroalimentación valiosa",
+      "measurement": [
+        "Tamaño y actividad de la red",
+        "Cantidad de boomerangs",
+        "Referencias y leads de alumni",
+        "Nivel de compromiso de participantes"
+      ]
+    }
+  },
+  "long_term_incentives": {
+    "name": "Planes de incentivos a largo plazo",
+    "description": "Recompensas de retención y rendimiento a varios años",
+    "effect": "longterm",
+    "frequency": "Anualmente",
+    "implementation": "3 meses",
+    "recipe": {
+      "goal": "Vincular éxito a largo plazo de empleados con éxito de empresa",
+      "preparation": [
+        "Definir estructura de incentivos a largo plazo",
+        "Consultar con abogados y expertos fiscales",
+        "Desarrollar condiciones y métricas de vesting",
+        "Crear estrategia de comunicación"
+      ],
+      "algorithm": [
+        "Implementar programa de opciones o acciones fantasma",
+        "Asegurar transparencia de condiciones y cálculos",
+        "Informar regularmente sobre valor de incentivos",
+        "Vincular vesting con hitos clave",
+        "Crear mecanismos de realización de valor"
+      ],
+      "mistakes": [
+        "Condiciones complejas e incomprensibles",
+        "Comunicación insuficiente del valor",
+        "Falta de liquidez de opciones",
+        "Distribución injusta"
+      ],
+      "result": "Retención a largo plazo, mentalidad de propietario, reducción de rotación de personas clave",
+      "measurement": [
+        "Nivel de participación en programa",
+        "Período promedio de propiedad",
+        "Indicadores de retención de participantes",
+        "Comprensión del programa (encuestas)"
+      ]
+    }
+  },
+  "workspace_design": {
+    "name": "Diseño y personalización del espacio de trabajo",
+    "description": "Creación de entornos de trabajo inspiradores y personalizados",
+    "effect": "longterm",
+    "frequency": "Anualmente",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Crear ambiente de trabajo que promueva productividad, creatividad y bienestar",
+      "preparation": [
+        "Realizar investigación de necesidades de empleados",
+        "Estudiar mejores prácticas de diseño de oficinas",
+        "Definir presupuesto y prioridades",
+        "Involucrar empleados en proceso de diseño"
+      ],
+      "algorithm": [
+        "Crear zonas diversas para diferentes tipos de trabajo",
+        "Asegurar posibilidades de personalización",
+        "Implementar elementos de confort e inspiración",
+        "Proporcionar flexibilidad en elección de lugar de trabajo",
+        "Recopilar feedback regularmente y mejorar espacio"
+      ],
+      "mistakes": [
+        "Diseño sin considerar necesidades reales",
+        "Forma más importante que función",
+        "Falta de diversidad de zonas",
+        "Ignorar cuestiones de ergonomía"
+      ],
+      "result": "Aumento de productividad y creatividad, mejor bienestar, atracción de talento",
+      "measurement": [
+        "Nivel de satisfacción con espacio de trabajo",
+        "Uso de diferentes zonas",
+        "Indicadores de productividad",
+        "Impacto en atracción de candidatos"
+      ]
+    }
+  },
+  "strategic_planning": {
+    "name": "Participación en planificación estratégica",
+    "description": "Incluir empleados en discusiones de estrategia organizacional",
+    "effect": "longterm",
+    "frequency": "Trimestralmente",
+    "implementation": "1 mes",
+    "recipe": {
+      "goal": "Involucrar empleados en formación de estrategia de empresa",
+      "preparation": [
+        "Definir formato de participación de empleados",
+        "Preparar contexto estratégico",
+        "Capacitar facilitadores de sesiones",
+        "Crear espacio seguro para ideas"
+      ],
+      "algorithm": [
+        "Realizar sesiones estratégicas con participación amplia",
+        "Recopilar ideas y propuestas",
+        "Asegurar transparencia del proceso de toma de decisiones",
+        "Informar regularmente sobre implementación de estrategia",
+        "Reconocer contribución de empleados a estrategia"
+      ],
+      "mistakes": [
+        "Involucramiento formal sin influencia real",
+        "Lenguaje complejo sin explicaciones",
+        "Falta de retroalimentación sobre propuestas",
+        "Cambios de estrategia sin explicar razones"
+      ],
+      "result": "Mejor comprensión de estrategia, compromiso, insights de calidad desde abajo",
+      "measurement": [
+        "Porcentaje de empleados participando en planificación",
+        "Comprensión de estrategia (encuestas)",
+        "Cantidad de ideas de empleados implementadas",
+        "Nivel de compromiso en implementación"
+      ]
+    }
+  },
+  "continuous_feedback": {
+    "name": "Cultura de retroalimentación continua",
+    "description": "Mecanismos regulares de retroalimentación constructiva",
+    "effect": "longterm",
+    "frequency": "Continuo",
+    "implementation": "2 meses",
+    "recipe": {
+      "goal": "Crear cultura donde la retroalimentación es parte natural del trabajo",
+      "preparation": [
+        "Capacitar a todos los empleados en habilidades de retroalimentación",
+        "Seleccionar herramientas para registrar feedback",
+        "Crear espacio seguro para intercambio",
+        "Definir procesos y frecuencia de retroalimentación"
+      ],
+      "algorithm": [
+        "Implementar check-ins regulares entre gerente y empleado",
+        "Lanzar feedback entre pares",
+        "Asegurar retroalimentación inmediata sobre situaciones",
+        "Vincular feedback con desarrollo, no solo evaluación",
+        "Modelar cultura de retroalimentación por líderes"
+      ],
+      "mistakes": [
+        "Feedback solo de arriba hacia abajo",
+        "Enfoque en negativo y crítica",
+        "Falta de acciones después de retroalimentación",
+        "Proceso formal sin sinceridad"
+      ],
+      "result": "Desarrollo rápido, crecimiento de confianza, mejora de efectividad de equipos",
+      "measurement": [
+        "Frecuencia de retroalimentación",
+        "Calidad de feedback (evaluación de receptores)",
+        "Cambios en comportamiento después de feedback",
+        "Seguridad psicológica en equipos"
+      ]
+    }
+  }
+}
